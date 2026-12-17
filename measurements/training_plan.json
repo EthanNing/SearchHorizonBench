@@ -1,0 +1,20 @@
+{
+  "source": "Original Test-1632 outer folds and all ten nested samples at each requested budget",
+  "input": "Question text only",
+  "selection": "Use the old Test-400 development choice for all fits",
+  "prior_selection": {
+    "learning_rate": 3e-05,
+    "epochs": 1,
+    "CV_loss": 0.061442592362035094
+  },
+  "training": "MiniLM-L6-v2, mean pooling, tanh head, all parameters updated. Equal-stratum MSE. AdamW, head LR 0.001, batch 8, gradient norm 1.",
+  "budgets": [
+    120,
+    1100
+  ],
+  "repeats": 10,
+  "outer_folds": 4,
+  "device": "cuda",
+  "plan": "Each fit evaluated separately. Score on held-out outcomes only. Charge actual external inference tokens for the public ridge and zero API tokens for the local model. Also report local input length.",
+  "new_api_calls": 0
+}

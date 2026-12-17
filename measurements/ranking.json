@@ -1,0 +1,828 @@
+{
+  "one_draw": {
+    "n": 1632,
+    "replays": 10000,
+    "method_order": [
+      "metadata",
+      "task_prior",
+      "public_ridge",
+      "map",
+      "global_prior",
+      "zero",
+      "raw"
+    ],
+    "same_full_ranking_fraction": 0.2253,
+    "same_winner_fraction": 0.7329,
+    "pairs": {
+      "raw vs public_ridge": {
+        "difference": 0.03143206842812489,
+        "ci": [
+          0.023349635830349748,
+          0.039112011188898996
+        ],
+        "same_sign_fraction": 1.0,
+        "resolved": true
+      },
+      "raw vs task_prior": {
+        "difference": 0.03172039311111111,
+        "ci": [
+          0.023491591261260356,
+          0.039409949264523965
+        ],
+        "same_sign_fraction": 1.0,
+        "resolved": true
+      },
+      "raw vs metadata": {
+        "difference": 0.03207507354113942,
+        "ci": [
+          0.023731305972351187,
+          0.039807502113698476
+        ],
+        "same_sign_fraction": 1.0,
+        "resolved": true
+      },
+      "raw vs global_prior": {
+        "difference": 0.031157025055555503,
+        "ci": [
+          0.022942663125231126,
+          0.03879606670522028
+        ],
+        "same_sign_fraction": 1.0,
+        "resolved": true
+      },
+      "raw vs map": {
+        "difference": 0.03130539493359584,
+        "ci": [
+          0.023250458481541704,
+          0.0389637174131136
+        ],
+        "same_sign_fraction": 1.0,
+        "resolved": true
+      },
+      "raw vs zero": {
+        "difference": 0.028163969500000004,
+        "ci": [
+          0.01864511369182666,
+          0.03663700656866505
+        ],
+        "same_sign_fraction": 1.0,
+        "resolved": true
+      },
+      "public_ridge vs task_prior": {
+        "difference": 0.00028832468298622396,
+        "ci": [
+          -0.0014051300260339056,
+          0.0019101325505494495
+        ],
+        "same_sign_fraction": 0.6113,
+        "resolved": false
+      },
+      "public_ridge vs metadata": {
+        "difference": 0.000643005113014536,
+        "ci": [
+          -0.0008422547759751777,
+          0.00201600944056346
+        ],
+        "same_sign_fraction": 0.7575,
+        "resolved": false
+      },
+      "public_ridge vs global_prior": {
+        "difference": -0.00027504337256938375,
+        "ci": [
+          -0.0009977839203756868,
+          0.00041421516777682016
+        ],
+        "same_sign_fraction": 0.7089,
+        "resolved": false
+      },
+      "public_ridge vs map": {
+        "difference": -0.00012667349452904998,
+        "ci": [
+          -0.00019862505996997112,
+          -5.876505678310718e-05
+        ],
+        "same_sign_fraction": 0.9867,
+        "resolved": true
+      },
+      "public_ridge vs zero": {
+        "difference": -0.0032680989281248835,
+        "ci": [
+          -0.00551454769330015,
+          -0.0013467234860886391
+        ],
+        "same_sign_fraction": 0.996,
+        "resolved": true
+      },
+      "task_prior vs metadata": {
+        "difference": 0.000354680430028312,
+        "ci": [
+          -5.400310411898629e-05,
+          0.0007315835311363237
+        ],
+        "same_sign_fraction": 0.9754,
+        "resolved": false
+      },
+      "task_prior vs global_prior": {
+        "difference": -0.0005633680555556077,
+        "ci": [
+          -0.0017181448197478358,
+          0.0006057078217157512
+        ],
+        "same_sign_fraction": 0.7902,
+        "resolved": false
+      },
+      "task_prior vs map": {
+        "difference": -0.00041499817751527394,
+        "ci": [
+          -0.002052456902509682,
+          0.0012965305201374149
+        ],
+        "same_sign_fraction": 0.6523,
+        "resolved": false
+      },
+      "task_prior vs zero": {
+        "difference": -0.0035564236111111074,
+        "ci": [
+          -0.005328964148769994,
+          -0.0018635505724757587
+        ],
+        "same_sign_fraction": 1.0,
+        "resolved": true
+      },
+      "metadata vs global_prior": {
+        "difference": -0.0009180484855839197,
+        "ci": [
+          -0.0018462945800922336,
+          3.294500351625831e-05
+        ],
+        "same_sign_fraction": 0.9529,
+        "resolved": false
+      },
+      "metadata vs map": {
+        "difference": -0.000769678607543586,
+        "ci": [
+          -0.0021620772693395347,
+          0.0007433719587034141
+        ],
+        "same_sign_fraction": 0.7886,
+        "resolved": false
+      },
+      "metadata vs zero": {
+        "difference": -0.0039111040411394194,
+        "ci": [
+          -0.005521812928094082,
+          -0.0023763329928607746
+        ],
+        "same_sign_fraction": 1.0,
+        "resolved": true
+      },
+      "global_prior vs map": {
+        "difference": 0.00014836987804033377,
+        "ci": [
+          -0.0005594137567266359,
+          0.0008922399164433488
+        ],
+        "same_sign_fraction": 0.6066,
+        "resolved": false
+      },
+      "global_prior vs zero": {
+        "difference": -0.0029930555555554997,
+        "ci": [
+          -0.004635851057060568,
+          -0.001586646833173736
+        ],
+        "same_sign_fraction": 0.9997,
+        "resolved": true
+      },
+      "map vs zero": {
+        "difference": -0.0031414254335958335,
+        "ci": [
+          -0.0054091718188840855,
+          -0.0012037953348054185
+        ],
+        "same_sign_fraction": 0.994,
+        "resolved": true
+      }
+    },
+    "scope": "Each replay samples one outcome independently per action per question from the original four. It shares outcomes with the four-draw estimate. Comparisons use paired differences with the common moment canceled."
+  },
+  "original_panel": {
+    "counts": {
+      "unresolved_reference": 10,
+      "agree": 4,
+      "inconclusive": 1
+    },
+    "point_agree": 13,
+    "comparisons": 15,
+    "pairs": {
+      "Flash_raw vs Pro_raw": {
+        "four": [
+          -0.014981250000000005,
+          -0.0709653125,
+          0.028719374999999984
+        ],
+        "eight": [
+          -0.0176375,
+          -0.05470640625,
+          0.012900781249999993
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "Flash_raw vs Pro_probability_affine": {
+        "four": [
+          0.028721794608074502,
+          0.011919929596086782,
+          0.0479581640385801
+        ],
+        "eight": [
+          0.012062563585784962,
+          0.0003459920124535884,
+          0.024667784308458302
+        ],
+        "verdict": "agree",
+        "point_agrees": true
+      },
+      "Flash_raw vs prior": {
+        "four": [
+          0.02975624800701531,
+          0.013424526466836737,
+          0.04866936463647959
+        ],
+        "eight": [
+          0.012700583944515308,
+          0.0010747817681760236,
+          0.02537582110969388
+        ],
+        "verdict": "agree",
+        "point_agrees": true
+      },
+      "Flash_raw vs zero": {
+        "four": [
+          0.03153125,
+          0.015455781250000002,
+          0.049894375
+        ],
+        "eight": [
+          0.012156250000000004,
+          -0.00014437500000000466,
+          0.025225624999999988
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "Flash_probability_affine vs Flash_raw": {
+        "four": [
+          -0.02934749350645227,
+          -0.04806881861732014,
+          -0.013183249198421195
+        ],
+        "eight": [
+          -0.010906427061721985,
+          -0.023883875467481688,
+          0.001351201033467947
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "Flash_probability_affine vs Pro_raw": {
+        "four": [
+          -0.04432874350645227,
+          -0.09722250311738062,
+          -0.0015391909853997997
+        ],
+        "eight": [
+          -0.028543927061721985,
+          -0.06436472392692948,
+          0.0015489373308284358
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "Flash_probability_affine vs Pro_probability_affine": {
+        "four": [
+          -0.0006256988983777711,
+          -0.0031338693028930744,
+          0.0016434955681488778
+        ],
+        "eight": [
+          0.0011561365240629752,
+          -0.0005292655582304854,
+          0.0027662417495365123
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": false
+      },
+      "Flash_probability_affine vs prior": {
+        "four": [
+          0.0004087545005630426,
+          -0.00025038970072786365,
+          0.0010816306365639592
+        ],
+        "eight": [
+          0.0017941568827933223,
+          0.0004049022702700335,
+          0.0035784469518697257
+        ],
+        "verdict": "inconclusive",
+        "point_agrees": true
+      },
+      "Flash_probability_affine vs zero": {
+        "four": [
+          0.0021837564935477316,
+          -0.0009937809811169,
+          0.005688191961213528
+        ],
+        "eight": [
+          0.0012498229382780163,
+          -0.0009486897963608902,
+          0.003307586125743134
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "Pro_raw vs prior": {
+        "four": [
+          0.044737498007015306,
+          0.001981414022640312,
+          0.09769981943558674
+        ],
+        "eight": [
+          0.030338083944515305,
+          0.0010320125159438735,
+          0.06554478037308673
+        ],
+        "verdict": "agree",
+        "point_agrees": true
+      },
+      "Pro_raw vs zero": {
+        "four": [
+          0.0465125,
+          0.002455937500000002,
+          0.10171890625000002
+        ],
+        "eight": [
+          0.02979375,
+          -0.0004876562500000017,
+          0.0665190625
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "Pro_probability_affine vs Pro_raw": {
+        "four": [
+          -0.0437030446080745,
+          -0.095046857291501,
+          -0.001613810504413075
+        ],
+        "eight": [
+          -0.02970006358578496,
+          -0.06446798538825381,
+          -0.00032309428128125085
+        ],
+        "verdict": "agree",
+        "point_agrees": true
+      },
+      "Pro_probability_affine vs prior": {
+        "four": [
+          0.0010344533989408134,
+          -0.0015975370232515808,
+          0.0037929913047611177
+        ],
+        "eight": [
+          0.0006380203587303467,
+          -0.0010595166272417858,
+          0.002130613380214795
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "Pro_probability_affine vs zero": {
+        "four": [
+          0.0028094553919255027,
+          -0.002437263791021134,
+          0.008379282328455414
+        ],
+        "eight": [
+          9.368641421504101e-05,
+          -0.0027373443368945024,
+          0.0028273928940946704
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "prior vs zero": {
+        "four": [
+          0.0017750019929846895,
+          -0.0008756676498724479,
+          0.00508833904655611
+        ],
+        "eight": [
+          -0.0005443339445153055,
+          -0.002532336176658158,
+          0.0014436682876275472
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": false
+      }
+    },
+    "n": 16,
+    "draws_per_arm": 12,
+    "scoring": "One new masked AI reference check on 77 unique question-answer pairs. Action, repetition index and original grades concealed during rating. Ambiguities projected to zero. Fixed metadata sample, four per source/action cell, 10,000 stratified state bootstraps. All 15 method pairs. Descriptive pointwise intervals.",
+    "distinct_equivalent": 58,
+    "ambiguous": 3
+  },
+  "qwen": {
+    "counts": {
+      "agree": 4,
+      "unresolved_reference": 2
+    },
+    "point_agree": 6,
+    "comparisons": 6,
+    "pairs": {
+      "full vs half": {
+        "four": [
+          0.04973278985507244,
+          0.03203722886029412,
+          0.06854905462184872
+        ],
+        "eight": [
+          0.04801177536231882,
+          0.030983439231670917,
+          0.0663996798689696
+        ],
+        "verdict": "agree",
+        "point_agrees": true
+      },
+      "full vs quarter": {
+        "four": [
+          0.058950407608695646,
+          0.03499608895116708,
+          0.0837820982952256
+        ],
+        "eight": [
+          0.056368885869565205,
+          0.033457686870604214,
+          0.08033148511935585
+        ],
+        "verdict": "agree",
+        "point_agrees": true
+      },
+      "full vs zero": {
+        "four": [
+          0.057735507246376806,
+          0.029134625204248362,
+          0.08628568820507648
+        ],
+        "eight": [
+          0.054293478260869554,
+          0.02707658170544337,
+          0.08153222364489969
+        ],
+        "verdict": "agree",
+        "point_agrees": true
+      },
+      "half vs quarter": {
+        "four": [
+          0.009217617753623186,
+          0.002817039000768216,
+          0.015290169618983952
+        ],
+        "eight": [
+          0.008357110507246376,
+          0.0022236186594202885,
+          0.014144237598339155
+        ],
+        "verdict": "agree",
+        "point_agrees": true
+      },
+      "half vs zero": {
+        "four": [
+          0.008002717391304346,
+          -0.0034202282475490195,
+          0.018353552987702332
+        ],
+        "eight": [
+          0.006281702898550723,
+          -0.004799482700135685,
+          0.016283183396464642
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      },
+      "quarter vs zero": {
+        "four": [
+          -0.0012149003623188408,
+          -0.006539531360973011,
+          0.00342762276785714
+        ],
+        "eight": [
+          -0.002075407608695652,
+          -0.007149493976398274,
+          0.0024056312874571905
+        ],
+        "verdict": "unresolved_reference",
+        "point_agrees": true
+      }
+    },
+    "scope": "Fixed Qwen reader and forecaster on 69 questions, each with two matched histories. Normalized EM, four draws versus eight disjoint draws. Four deterministic shrinkage levels on one forecast. Intervals resample support components.",
+    "support_components": 63,
+    "outcome_draws": {
+      "forecast": 258,
+      "answer": 3792,
+      "length_failure": 74
+    },
+    "Brier": {
+      "Flash": [
+        0.36339975845410627,
+        0.29354713802562526,
+        0.43630320667787825
+      ],
+      "Qwen": [
+        0.3803864734299518,
+        0.30181769876505415,
+        0.4613049512987011
+      ],
+      "Qwen_minus_Flash": [
+        0.01698671497584542,
+        -0.058339996907118385,
+        0.09534880514705882
+      ]
+    },
+    "gain_MSE": {
+      "Flash": [
+        0.1277649685258381,
+        0.0869116241512904,
+        0.17628751194376194
+      ],
+      "Qwen": [
+        0.11946201141853315,
+        0.08211437213284228,
+        0.16272974519353195
+      ],
+      "Qwen_minus_Flash": [
+        -0.008302957107304939,
+        -0.062081636581222344,
+        0.042851723052442184
+      ]
+    },
+    "mean_gain": {
+      "Flash": [
+        0.08454106280193237,
+        0.030402846027846032,
+        0.14705882352941177
+      ],
+      "Qwen": [
+        0.08091787439613528,
+        0.028186274509803922,
+        0.14393939393939392
+      ],
+      "Qwen_minus_Flash": [
+        -0.0036231884057971037,
+        -0.06692445286195285,
+        0.058823529411764705
+      ]
+    },
+    "THINK": {
+      "Flash": [
+        0.2717391304347826,
+        0.17279411764705885,
+        0.38164746917585984
+      ],
+      "Qwen": [
+        0.20652173913043478,
+        0.11824114226166467,
+        0.3063725490196078
+      ],
+      "Qwen_minus_Flash": [
+        -0.06521739130434782,
+        -0.13809523809523808,
+        0.00241545893719807
+      ]
+    },
+    "SEARCH": {
+      "Flash": [
+        0.356280193236715,
+        0.2420005707762557,
+        0.4761949182658138
+      ],
+      "Qwen": [
+        0.28743961352657005,
+        0.18357487922705315,
+        0.4
+      ],
+      "Qwen_minus_Flash": [
+        -0.06884057971014493,
+        -0.14394209956709958,
+        0.0
+      ]
+    },
+    "reached": {
+      "Flash": {
+        "1": {
+          "total": 60,
+          "flagged": 6,
+          "flagged_rows": [
+            [
+              10,
+              4.0,
+              4.0
+            ],
+            [
+              20,
+              0.0,
+              2.0
+            ],
+            [
+              22,
+              2.0,
+              4.0
+            ],
+            [
+              52,
+              0.0,
+              0.0
+            ],
+            [
+              70,
+              4.0,
+              4.0
+            ],
+            [
+              102,
+              3.0,
+              4.0
+            ]
+          ],
+          "at_least_3_hits_and_no_improvement": [
+            10,
+            70
+          ]
+        },
+        "2": {
+          "total": 60,
+          "flagged": 11,
+          "flagged_rows": [
+            [
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4,
+              0.0,
+              0.0
+            ],
+            [
+              10,
+              4.0,
+              4.0
+            ],
+            [
+              20,
+              2.0,
+              3.0
+            ],
+            [
+              22,
+              4.0,
+              4.0
+            ],
+            [
+              40,
+              4.0,
+              4.0
+            ],
+            [
+              52,
+              0.0,
+              0.0
+            ],
+            [
+              70,
+              4.0,
+              4.0
+            ],
+            [
+              80,
+              4.0,
+              4.0
+            ],
+            [
+              102,
+              4.0,
+              0.0
+            ],
+            [
+              106,
+              4.0,
+              4.0
+            ]
+          ],
+          "at_least_3_hits_and_no_improvement": [
+            10,
+            22,
+            40,
+            70,
+            80,
+            102,
+            106
+          ]
+        }
+      },
+      "Qwen": {
+        "1": {
+          "total": 60,
+          "flagged": 6,
+          "flagged_rows": [
+            [
+              5,
+              0.0,
+              0.0
+            ],
+            [
+              11,
+              4.0,
+              4.0
+            ],
+            [
+              61,
+              0.0,
+              0.0
+            ],
+            [
+              65,
+              0.0,
+              0.0
+            ],
+            [
+              71,
+              0.0,
+              4.0
+            ],
+            [
+              95,
+              0.0,
+              0.0
+            ]
+          ],
+          "at_least_3_hits_and_no_improvement": [
+            11
+          ]
+        },
+        "2": {
+          "total": 60,
+          "flagged": 8,
+          "flagged_rows": [
+            [
+              5,
+              0.0,
+              0.0
+            ],
+            [
+              31,
+              0.0,
+              0.0
+            ],
+            [
+              41,
+              4.0,
+              4.0
+            ],
+            [
+              63,
+              4.0,
+              4.0
+            ],
+            [
+              71,
+              4.0,
+              4.0
+            ],
+            [
+              95,
+              0.0,
+              4.0
+            ],
+            [
+              103,
+              0.0,
+              0.0
+            ],
+            [
+              105,
+              4.0,
+              4.0
+            ]
+          ],
+          "at_least_3_hits_and_no_improvement": [
+            41,
+            63,
+            71,
+            105
+          ]
+        }
+      }
+    }
+  }
+}

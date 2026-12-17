@@ -1,0 +1,32 @@
+{
+  "disagreement": {
+    "n": 100,
+    "counts": {
+      "uncertain_precision_or_scope": 37,
+      "different_target": 12,
+      "same_target": 25,
+      "partial_or_granularity": 26
+    },
+    "semantic_yes_em_no": {
+      "different_target": 7,
+      "same_target": 13,
+      "uncertain_precision_or_scope": 22,
+      "partial_or_granularity": 15
+    }
+  },
+  "random_control": {
+    "n": 100,
+    "counts": {
+      "different_target": 39,
+      "uncertain_precision_or_scope": 5,
+      "same_target": 52,
+      "partial_or_granularity": 3,
+      "abstained": 1
+    },
+    "semantic_yes_em_no": {
+      "uncertain_precision_or_scope": 3,
+      "same_target": 33,
+      "partial_or_granularity": 1
+    }
+  }
+}

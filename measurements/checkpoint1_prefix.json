@@ -1,0 +1,2641 @@
+{
+  "hotpotqa_fresh_5ae71bee554299572ea546ea__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3037
+  },
+  "hotpotqa_fresh_5a74581555429979e2882912__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6506941112312468,
+      0.7089237690259035
+    ],
+    "fee": 3523
+  },
+  "hotpotqa_fresh_5ab4774d5542991751b4d781__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9741077249406085,
+      0.9667922144613581
+    ],
+    "fee": 3660
+  },
+  "hotpotqa_fresh_5abc1ca15542993a06baf88d__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8257064616191315,
+      0.8394528709219291
+    ],
+    "fee": 4517
+  },
+  "hotpotqa_fresh_5abf1e825542997ec76fd3cb__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2185
+  },
+  "hotpotqa_fresh_5ae64b015542992ae0d162bc__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6952114919560272,
+      0.753429897621267
+    ],
+    "fee": 2979
+  },
+  "hotpotqa_fresh_5abd001d5542993a06baf9f2__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9091406099244013,
+      0.9095366256011911
+    ],
+    "fee": 3559
+  },
+  "hotpotqa_fresh_5adddd075542992200553b71__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9158676237171675,
+      0.9355131001608687
+    ],
+    "fee": 3798
+  },
+  "hotpotqa_fresh_5a89e4585542992e4fca8454__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9309934597546347,
+      0.935842066546482
+    ],
+    "fee": 3601
+  },
+  "hotpotqa_fresh_5a7dedb55542995f4f402317__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9893415332721033,
+      0.968780743814451
+    ],
+    "fee": 2614
+  },
+  "hotpotqa_fresh_5aba18ee5542994dbf0198b4__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4927857766499687,
+      0.5699181110335829
+    ],
+    "fee": 3100
+  },
+  "hotpotqa_fresh_5ac2cb09554299657fa29066__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8051714758630253,
+      0.8280862251583414
+    ],
+    "fee": 3234
+  },
+  "hotpotqa_fresh_5a78d9c455429970f5fffda7__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5159072106715491,
+      0.6333824330589584
+    ],
+    "fee": 3860
+  },
+  "hotpotqa_fresh_5ae1f2d4554299234fd04358__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4252836513437003,
+      0.5267656060978789
+    ],
+    "fee": 3578
+  },
+  "hotpotqa_fresh_5a8add4c5542992d82986fb4__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6799108574553863,
+      0.7600108374634817
+    ],
+    "fee": 2667
+  },
+  "hotpotqa_fresh_5a802bf05542992bc0c4a6b7__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6836046082203059,
+      0.7066878225831066
+    ],
+    "fee": 2785
+  },
+  "hotpotqa_fresh_5a7503945542996c70cfae76__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7833563163352261,
+      0.7999259503272499
+    ],
+    "fee": 3176
+  },
+  "hotpotqa_fresh_5a7dd8cb5542995f4f4022d0__checkpoint1__deepseek-flash": {
+    "p": [
+      0.998757575343793,
+      0.9851777268924857
+    ],
+    "fee": 3011
+  },
+  "hotpotqa_fresh_5adc094a55429947ff1738c0__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2958
+  },
+  "hotpotqa_fresh_5a8530cc5542992a431d1aeb__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7058901285146947,
+      0.7438676421389958
+    ],
+    "fee": 2893
+  },
+  "hotpotqa_fresh_5a84b8555542991dd0999db2__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8307008278983111,
+      0.850844511689688
+    ],
+    "fee": 3450
+  },
+  "hotpotqa_fresh_5abdba405542993f32c2a023__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9663734153998043,
+      0.9460338629119658
+    ],
+    "fee": 3170
+  },
+  "hotpotqa_fresh_5a84f4c75542997175ce1f31__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      0.9820238573468407
+    ],
+    "fee": 2880
+  },
+  "hotpotqa_fresh_5abdf1fe55429976d4830a31__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3183200418625177,
+      0.44060930290977035
+    ],
+    "fee": 2719
+  },
+  "hotpotqa_fresh_5ac0d5a1554299294b219025__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2947
+  },
+  "hotpotqa_fresh_5adf92f15542995534e8c7f3__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5404279491208533,
+      0.6042489452751387
+    ],
+    "fee": 3505
+  },
+  "hotpotqa_fresh_5a78d70b55429974737f78d1__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7701962442173016,
+      0.7979472340270422
+    ],
+    "fee": 4083
+  },
+  "hotpotqa_fresh_5ab480c45542990594ba9c36__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9510999290492086,
+      0.9536748373880952
+    ],
+    "fee": 3148
+  },
+  "hotpotqa_fresh_5a71674f5542994082a3e819__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6363319617345229,
+      0.6788247519051068
+    ],
+    "fee": 3027
+  },
+  "hotpotqa_fresh_5abcf51c554299700f9d7949__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3220
+  },
+  "hotpotqa_fresh_5ab504865542991779162d52__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6744682910614963,
+      0.7352720023228715
+    ],
+    "fee": 3709
+  },
+  "hotpotqa_fresh_5ab9d0b755429955dce3ed8f__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9840847448405216,
+      0.9844550265592475
+    ],
+    "fee": 3184
+  },
+  "hotpotqa_fresh_5a81fa59554299676cceb1b0__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2169
+  },
+  "hotpotqa_fresh_5ae6529a55429929b0807b32__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3301
+  },
+  "hotpotqa_fresh_5ab5cd0d554299488d4d9a30__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8499394596672897,
+      0.8532376217675092
+    ],
+    "fee": 3750
+  },
+  "hotpotqa_fresh_5a77a3905542992a6e59df40__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9824124704776993,
+      0.9749918059086924
+    ],
+    "fee": 3812
+  },
+  "hotpotqa_fresh_5a8e2fe95542995085b373d0__checkpoint1__deepseek-flash": {
+    "p": [
+      0.856974847877069,
+      0.8770763958032742
+    ],
+    "fee": 3545
+  },
+  "hotpotqa_fresh_5a84e21d5542997b5ce3ff7c__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9615546068417674,
+      0.9479549990655455
+    ],
+    "fee": 3445
+  },
+  "hotpotqa_fresh_5ab1c693554299722f9b4c66__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8423238127770463,
+      0.8606081407363001
+    ],
+    "fee": 3169
+  },
+  "hotpotqa_fresh_5a7a45425542990783324ee2__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9837803935205713,
+      1.0
+    ],
+    "fee": 3053
+  },
+  "hotpotqa_fresh_5ade5b835542997c77adee10__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7777807051203125,
+      0.800777667750573
+    ],
+    "fee": 3546
+  },
+  "hotpotqa_fresh_5a7a749d5542994f819ef1e0__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4641177999148354,
+      0.5166697791902035
+    ],
+    "fee": 2920
+  },
+  "hotpotqa_fresh_5a8efef05542997ba9cb3178__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2899
+  },
+  "hotpotqa_fresh_5adfd56655429925eb1afaac__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6948487562007145,
+      0.7188718485431551
+    ],
+    "fee": 3223
+  },
+  "hotpotqa_fresh_5a7137dc5542994082a3e68a__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8285370843582178,
+      0.8531889327080517
+    ],
+    "fee": 3723
+  },
+  "hotpotqa_fresh_5add98ef5542997545bbbd82__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8880111318367256,
+      0.8941523475956913
+    ],
+    "fee": 2472
+  },
+  "hotpotqa_fresh_5a77731955429972597f1541__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8305905170938994,
+      0.8465249574553368
+    ],
+    "fee": 3837
+  },
+  "hotpotqa_fresh_5ae3d8415542992f92d8239a__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5804577488987557,
+      0.6457067266808753
+    ],
+    "fee": 3282
+  },
+  "hotpotqa_fresh_5a8ba45b554299240d9c2051__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4010539198341099,
+      0.5143590578171927
+    ],
+    "fee": 3833
+  },
+  "hotpotqa_fresh_5a84f5195542994c784dda9d__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6581948343571393,
+      0.710648576445642
+    ],
+    "fee": 2336
+  },
+  "hotpotqa_fresh_5ae35c945542992e3233c3bd__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8693381328358257,
+      0.8884048730438725
+    ],
+    "fee": 3823
+  },
+  "hotpotqa_fresh_5a8b71915542995d1e6f1393__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5316342210483447,
+      0.6229510293761191
+    ],
+    "fee": 3422
+  },
+  "hotpotqa_fresh_5ae4a2d05542995ad6573de1__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3070
+  },
+  "hotpotqa_fresh_5ae544035542992663a4f1af__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9600048834849256,
+      0.9611605548103177
+    ],
+    "fee": 3790
+  },
+  "hotpotqa_fresh_5a8cddd1554299441c6b9f3a__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4809569709666244,
+      0.563532899678925
+    ],
+    "fee": 3912
+  },
+  "hotpotqa_fresh_5ab67aba55429954757d32e7__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9555393729848931,
+      0.9435083655977832
+    ],
+    "fee": 2354
+  },
+  "hotpotqa_fresh_5a7c2f145542996dd594b8b4__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5095084264874267,
+      0.5490317174907873
+    ],
+    "fee": 3807
+  },
+  "hotpotqa_fresh_5a87ab905542996e4f3088c1__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8820083780588931,
+      0.9008962948322985
+    ],
+    "fee": 3479
+  },
+  "hotpotqa_fresh_5adf043b5542993a75d263d4__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8581090844655872,
+      0.8713973317928357
+    ],
+    "fee": 3342
+  },
+  "hotpotqa_fresh_5ac3dfb15542995c82c4ac71__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2893
+  },
+  "hotpotqa_fresh_5abface75542990832d3a196__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8377283923378878,
+      0.8384590050211344
+    ],
+    "fee": 2612
+  },
+  "hotpotqa_fresh_5a7180205542994082a3e856__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9732213510626289,
+      0.9553268835675649
+    ],
+    "fee": 3281
+  },
+  "hotpotqa_fresh_5adf5c175542995ec70e8fd0__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9896170595235823,
+      0.985494769681607
+    ],
+    "fee": 3374
+  },
+  "hotpotqa_fresh_5a72a51355429901807daf21__checkpoint1__deepseek-flash": {
+    "p": [
+      0.926649404520264,
+      0.9336617760628927
+    ],
+    "fee": 3963
+  },
+  "hotpotqa_fresh_5ae0f5fc554299422ee9957c__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9395404042944318,
+      0.9420020410204253
+    ],
+    "fee": 3275
+  },
+  "hotpotqa_fresh_5abe044d5542991f661060a7__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2445
+  },
+  "hotpotqa_fresh_5ae13bca55429901ffe4ae17__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      0.9854934339513907
+    ],
+    "fee": 2447
+  },
+  "hotpotqa_fresh_5abd93115542996e802b47e0__checkpoint1__deepseek-flash": {
+    "p": [
+      0.46299462810509895,
+      0.5446762780317562
+    ],
+    "fee": 3528
+  },
+  "hotpotqa_fresh_5a7717635542994aec3b71e3__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6243988695596735,
+      0.6737860930832132
+    ],
+    "fee": 2892
+  },
+  "hotpotqa_fresh_5ae8242455429952e35eaa54__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9159089994754808,
+      0.9341966404271681
+    ],
+    "fee": 3208
+  },
+  "hotpotqa_fresh_5ab487765542990594ba9c4e__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7957302678762892,
+      0.8292511752288895
+    ],
+    "fee": 3727
+  },
+  "hotpotqa_fresh_5a7b3b4f5542992d025e67ac__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8412802677278293,
+      0.8679266723973693
+    ],
+    "fee": 3688
+  },
+  "hotpotqa_fresh_5adec96e5542995534e8c712__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8544129616056138,
+      0.8789577641118722
+    ],
+    "fee": 3500
+  },
+  "hotpotqa_fresh_5a734f4455429901807dafba__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9217673460624959,
+      0.9069437266120337
+    ],
+    "fee": 3573
+  },
+  "hotpotqa_fresh_5abae1e65542996cc5e49ed2__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7470904689058074,
+      0.7783670219277562
+    ],
+    "fee": 3608
+  },
+  "hotpotqa_fresh_5ac473e4554299204fd21f54__checkpoint1__deepseek-flash": {
+    "p": [
+      0.703738269367895,
+      0.6921934429706478
+    ],
+    "fee": 2612
+  },
+  "hotpotqa_fresh_5a7b2c9155429927d897bf51__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      0.995219681456699
+    ],
+    "fee": 1820
+  },
+  "hotpotqa_fresh_5ae15e125542990adbacf773__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5794365432151958,
+      0.6309727502690712
+    ],
+    "fee": 3252
+  },
+  "hotpotqa_fresh_5ae0b8bb55429924de1b7145__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2616
+  },
+  "hotpotqa_fresh_5a78e3b955429974737f78f1__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8772046433273227,
+      0.9135543699655946
+    ],
+    "fee": 4396
+  },
+  "hotpotqa_fresh_5a7dd9445542997cc2c474ac__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9183084785078164,
+      0.9166986016618321
+    ],
+    "fee": 3457
+  },
+  "hotpotqa_fresh_5a7528e955429929fddd850e__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3578
+  },
+  "hotpotqa_fresh_5ac24cc45542996366519963__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9383992598697218,
+      0.9394270852178594
+    ],
+    "fee": 2819
+  },
+  "hotpotqa_fresh_5a8dd9d25542995a26add420__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3402
+  },
+  "hotpotqa_fresh_5a81b92a5542995ce29dcc52__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3274
+  },
+  "hotpotqa_fresh_5a8c301d554299240d9c20cb__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8392535882259461,
+      0.8267254065945167
+    ],
+    "fee": 2893
+  },
+  "hotpotqa_fresh_5ae3776e5542992e3233c40c__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7207501076014924,
+      0.7196383101436512
+    ],
+    "fee": 2699
+  },
+  "hotpotqa_fresh_5a85e24a5542994775f6067f__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7785702856055027,
+      0.824790908250837
+    ],
+    "fee": 3470
+  },
+  "hotpotqa_fresh_5a753ff455429916b01642bc__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9033597792432426,
+      0.9356777191174341
+    ],
+    "fee": 4424
+  },
+  "hotpotqa_fresh_5a84be095542992a431d1a97__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9603629477146773,
+      0.9653467937338622
+    ],
+    "fee": 3547
+  },
+  "hotpotqa_fresh_5a801e845542992097ad2fd9__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9137759276223569,
+      0.9270524322735132
+    ],
+    "fee": 2913
+  },
+  "hotpotqa_fresh_5a8e068b5542995085b37384__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9693930058441693,
+      0.9846882532515089
+    ],
+    "fee": 3028
+  },
+  "hotpotqa_fresh_5a84be845542991dd0999dcf__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2864
+  },
+  "hotpotqa_fresh_5a89a82c5542993b751ca973__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8143488323771326,
+      0.8459354031550858
+    ],
+    "fee": 3985
+  },
+  "hotpotqa_fresh_5a8b397955429971feec4674__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 1797
+  },
+  "hotpotqa_fresh_5a84f06f5542994c784dda92__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4730832171774717,
+      0.5807483461237801
+    ],
+    "fee": 3748
+  },
+  "hotpotqa_fresh_5ae1316555429901ffe4adda__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9046707523975338,
+      0.9271110633550848
+    ],
+    "fee": 3556
+  },
+  "hotpotqa_fresh_5ab3306a55429969a97a80fd__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8813244297410315,
+      0.8954167978884711
+    ],
+    "fee": 3796
+  },
+  "hotpotqa_fresh_5adde3a45542997545bbbdc2__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2060
+  },
+  "hotpotqa_fresh_5a7929c8554299029c4b5f11__checkpoint1__deepseek-flash": {
+    "p": [
+      0.949036258571639,
+      0.9469729731324088
+    ],
+    "fee": 3429
+  },
+  "hotpotqa_fresh_5aba943c554299232ef4a33e__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8882464559807337,
+      0.9057703741955285
+    ],
+    "fee": 2934
+  },
+  "hotpotqa_fresh_5adc0d2955429947ff1738e6__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2734
+  },
+  "hotpotqa_fresh_5ac13f425542991316484a96__checkpoint1__deepseek-flash": {
+    "p": [
+      0.27792725430072707,
+      0.398068949691265
+    ],
+    "fee": 3336
+  },
+  "hotpotqa_fresh_5ab2e3c45542991669774126__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8474983700130951,
+      0.8710401440290866
+    ],
+    "fee": 2538
+  },
+  "hotpotqa_fresh_5a729fa15542994cef4bc397__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9350584817407186,
+      0.9547146405337501
+    ],
+    "fee": 2962
+  },
+  "hotpotqa_fresh_5ab5f372554299488d4d9a60__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7378879686685129,
+      0.7615662765665316
+    ],
+    "fee": 3137
+  },
+  "hotpotqa_fresh_5a776bc855429966f1a36d3a__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8142724360840471,
+      0.8469864689839423
+    ],
+    "fee": 3672
+  },
+  "hotpotqa_fresh_5ae03cd855429924de1b7072__checkpoint1__deepseek-flash": {
+    "p": [
+      0.819666544379777,
+      0.8567406207653834
+    ],
+    "fee": 3088
+  },
+  "hotpotqa_fresh_5a7cd66a554299452d57ba90__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9752369396713698,
+      0.991025647732156
+    ],
+    "fee": 3408
+  },
+  "hotpotqa_fresh_5a8781b65542993e715abf8f__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9736750391248069,
+      0.967787423131764
+    ],
+    "fee": 1981
+  },
+  "hotpotqa_fresh_5a888abc5542997e5c09a604__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2639
+  },
+  "hotpotqa_fresh_5adc8d4f554299473435373d__checkpoint1__deepseek-flash": {
+    "p": [
+      0.952716655474253,
+      0.9549524793726178
+    ],
+    "fee": 2382
+  },
+  "hotpotqa_fresh_5ae3281a5542991a06ce9939__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3173
+  },
+  "hotpotqa_fresh_5a8e463a5542995a26add4b7__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6975491198323726,
+      0.7664229075076247
+    ],
+    "fee": 3271
+  },
+  "hotpotqa_fresh_5a78fe8155429970f5fffe11__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6166609651048789,
+      0.7029109989538731
+    ],
+    "fee": 3528
+  },
+  "hotpotqa_fresh_5a8b59a65542995d1e6f137c__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8201017192432908,
+      0.856122339560017
+    ],
+    "fee": 3039
+  },
+  "hotpotqa_fresh_5ab8ee035542991b5579f04b__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5419295451067929,
+      0.6227754770124195
+    ],
+    "fee": 3379
+  },
+  "hotpotqa_fresh_5ab930655542991b5579f12a__checkpoint1__deepseek-flash": {
+    "p": [
+      0.779045632485394,
+      0.8177412955246007
+    ],
+    "fee": 4002
+  },
+  "hotpotqa_fresh_5ade28cf5542997c77aded85__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3227
+  },
+  "hotpotqa_fresh_5ae224da554299234fd043ee__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8199819409738394,
+      0.8376869925846695
+    ],
+    "fee": 2689
+  },
+  "hotpotqa_fresh_5addfe1c5542995b365fabaf__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 1744
+  },
+  "hotpotqa_fresh_5ab95dd8554299743d22eb13__checkpoint1__deepseek-flash": {
+    "p": [
+      0.99209910155177,
+      0.9887211809409606
+    ],
+    "fee": 3282
+  },
+  "hotpotqa_fresh_5a7a633a55429941d65f2609__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7913155125063367,
+      0.8087817350074347
+    ],
+    "fee": 2815
+  },
+  "hotpotqa_fresh_5abc3d505542993a06baf8a7__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2964
+  },
+  "hotpotqa_fresh_5a78e9d155429970f5fffdcc__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5825518312121244,
+      0.647556771000891
+    ],
+    "fee": 3198
+  },
+  "hotpotqa_fresh_5adcd9fe5542990d50227d46__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8297343305359546,
+      0.8679474572114354
+    ],
+    "fee": 3815
+  },
+  "hotpotqa_fresh_5a713fb15542994082a3e6f0__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6670894131365935,
+      0.7031272878715512
+    ],
+    "fee": 2744
+  },
+  "hotpotqa_fresh_5ac11a8d5542992a796dedee__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      0.9858367607024133
+    ],
+    "fee": 2413
+  },
+  "hotpotqa_fresh_5a82d71555429966c78a6a94__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2732
+  },
+  "hotpotqa_fresh_5ae4bb1255429913cc2044e7__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5721599457099752,
+      0.6740086600764482
+    ],
+    "fee": 4187
+  },
+  "hotpotqa_fresh_5adcea3755429947343537ca__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7867629072149259,
+      0.836429896902082
+    ],
+    "fee": 3778
+  },
+  "hotpotqa_fresh_5a865cac55429960ec39b675__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2448
+  },
+  "hotpotqa_fresh_5a83305d55429966c78a6b4a__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7387686007084548,
+      0.787251335183924
+    ],
+    "fee": 3460
+  },
+  "hotpotqa_fresh_5ab7af9d5542993667793fe9__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8645789122338379,
+      0.8900796399226631
+    ],
+    "fee": 3036
+  },
+  "hotpotqa_fresh_5ae1847e55429920d52343ee__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6451785496068285,
+      0.7218856937139806
+    ],
+    "fee": 3600
+  },
+  "hotpotqa_fresh_5ab8f7535542991b5579f0a7__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9288907555538666,
+      0.9440373056305795
+    ],
+    "fee": 3654
+  },
+  "hotpotqa_fresh_5ac13a3d5542996f0d89cc75__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6760221460935115,
+      0.6873088524606327
+    ],
+    "fee": 3155
+  },
+  "hotpotqa_fresh_5a7ce100554299683c1c63b5__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9332955748156819,
+      0.9503317409213037
+    ],
+    "fee": 2645
+  },
+  "hotpotqa_fresh_5a756b175542996c70cfaef7__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9821485543559203,
+      0.9960461247017804
+    ],
+    "fee": 3393
+  },
+  "hotpotqa_fresh_5ab25004554299722f9b4cd7__checkpoint1__deepseek-flash": {
+    "p": [
+      0.900060428580684,
+      0.9032947447607544
+    ],
+    "fee": 3794
+  },
+  "hotpotqa_fresh_5a7f19eb55429934daa2fcdb__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9152589704548462,
+      0.9294624657804553
+    ],
+    "fee": 3422
+  },
+  "hotpotqa_fresh_5ab92e3c554299753720f777__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9384817517058028,
+      0.9613712032955373
+    ],
+    "fee": 3615
+  },
+  "hotpotqa_fresh_5a85f2f55542997b5ce40036__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7813423395621659,
+      0.8208696313431217
+    ],
+    "fee": 3998
+  },
+  "hotpotqa_fresh_5ac19ff65542994d76dcce8f__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9903023898634566,
+      0.9959980619475719
+    ],
+    "fee": 2629
+  },
+  "hotpotqa_fresh_5a7ca33f5542990527d554ee__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9380447023685415,
+      0.9366070706530989
+    ],
+    "fee": 2562
+  },
+  "hotpotqa_fresh_5a793f505542994bb9456fd1__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9958501249925245,
+      1.0
+    ],
+    "fee": 3703
+  },
+  "musique_fresh_2hop__530579_13529__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2448
+  },
+  "musique_fresh_2hop__35418_22458__checkpoint1__deepseek-flash": {
+    "p": [
+      0.36327356722208975,
+      0.466673260152213
+    ],
+    "fee": 3248
+  },
+  "musique_fresh_2hop__24661_81961__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8507836800121364,
+      0.8816124513596146
+    ],
+    "fee": 4537
+  },
+  "musique_fresh_2hop__439614_349102__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 2501
+  },
+  "musique_fresh_2hop__37097_53663__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8970607256602928,
+      0.9172726236609301
+    ],
+    "fee": 3414
+  },
+  "musique_fresh_2hop__632870_22402__checkpoint1__deepseek-flash": {
+    "p": [
+      0.33270337983372517,
+      0.4722626865552831
+    ],
+    "fee": 3642
+  },
+  "musique_fresh_2hop__6827_79845__checkpoint1__deepseek-flash": {
+    "p": [
+      0.300407571574989,
+      0.42862989804259444
+    ],
+    "fee": 3505
+  },
+  "musique_fresh_2hop__96137_62765__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7943249334191881,
+      0.822927242212662
+    ],
+    "fee": 3448
+  },
+  "musique_fresh_2hop__593866_80026__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9081256682780328,
+      0.9131114305090295
+    ],
+    "fee": 3425
+  },
+  "musique_fresh_2hop__622637_120171__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6902298861413901,
+      0.7354664794941276
+    ],
+    "fee": 3738
+  },
+  "musique_fresh_2hop__88834_356793__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      0.992465566922102
+    ],
+    "fee": 3735
+  },
+  "musique_fresh_2hop__51113_84616__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7692448004054488,
+      0.795742806650715
+    ],
+    "fee": 2772
+  },
+  "musique_fresh_2hop__30390_36634__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5481519071648978,
+      0.6232400065825409
+    ],
+    "fee": 3418
+  },
+  "musique_fresh_2hop__87053_319330__checkpoint1__deepseek-flash": {
+    "p": [
+      0.782921579319817,
+      0.8460369323167839
+    ],
+    "fee": 3693
+  },
+  "musique_fresh_2hop__29349_92763__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6744071892548843,
+      0.7415543217490308
+    ],
+    "fee": 2979
+  },
+  "musique_fresh_2hop__780238_110949__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9005610418708151,
+      0.8896737043541653
+    ],
+    "fee": 3242
+  },
+  "musique_fresh_2hop__66167_90991__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7194655256807703,
+      0.7514119943887233
+    ],
+    "fee": 3549
+  },
+  "musique_fresh_2hop__167577_31122__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7791146994003735,
+      0.8181347328767469
+    ],
+    "fee": 3383
+  },
+  "musique_fresh_2hop__539184_119915__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8540092719659428,
+      0.8736369044736171
+    ],
+    "fee": 4009
+  },
+  "musique_fresh_2hop__91626_96912__checkpoint1__deepseek-flash": {
+    "p": [
+      0.571458690000047,
+      0.6687954199302136
+    ],
+    "fee": 4268
+  },
+  "musique_fresh_2hop__374495_68633__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6214720340093497,
+      0.6924647713829251
+    ],
+    "fee": 3380
+  },
+  "musique_fresh_2hop__92900_512508__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8893196490863431,
+      0.9052670010738844
+    ],
+    "fee": 3364
+  },
+  "musique_fresh_2hop__55552_158105__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7018724601301274,
+      0.7558409102530129
+    ],
+    "fee": 2728
+  },
+  "musique_fresh_2hop__92051_827343__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8313303028020552,
+      0.8429284346465914
+    ],
+    "fee": 3819
+  },
+  "musique_fresh_2hop__55463_19033__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6748007835123975,
+      0.7359824981698073
+    ],
+    "fee": 3107
+  },
+  "musique_fresh_2hop__89764_827343__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9877489091938407,
+      0.9768114065459453
+    ],
+    "fee": 3475
+  },
+  "musique_fresh_2hop__326404_120065__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4974676691675124,
+      0.6140189597545195
+    ],
+    "fee": 3672
+  },
+  "musique_fresh_2hop__34595_160249__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7833427345256331,
+      0.8147163361729186
+    ],
+    "fee": 3595
+  },
+  "musique_fresh_2hop__7046_44085__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8531886412320115,
+      0.8597654505860962
+    ],
+    "fee": 3441
+  },
+  "musique_fresh_2hop__242753_658778__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9547040646724255,
+      0.9551624079076675
+    ],
+    "fee": 3381
+  },
+  "musique_fresh_2hop__676045_7292__checkpoint1__deepseek-flash": {
+    "p": [
+      0.43964563539961604,
+      0.5284153166174821
+    ],
+    "fee": 4217
+  },
+  "musique_fresh_2hop__96137_121319__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4944798513951234,
+      0.5852545582040845
+    ],
+    "fee": 2186
+  },
+  "musique_fresh_2hop__146919_29244__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8349579591232651,
+      0.8639467844608385
+    ],
+    "fee": 3558
+  },
+  "musique_fresh_2hop__60336_169233__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8432882793994272,
+      0.8742836928662076
+    ],
+    "fee": 3516
+  },
+  "musique_fresh_2hop__142699_67465__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 4023
+  },
+  "musique_fresh_2hop__30905_189318__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6441326634534721,
+      0.6958084660644128
+    ],
+    "fee": 2761
+  },
+  "musique_fresh_2hop__525242_52835__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9236916802533511,
+      0.9346152713720495
+    ],
+    "fee": 2655
+  },
+  "musique_fresh_2hop__686395_141338__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6999266670223216,
+      0.752460197092063
+    ],
+    "fee": 2735
+  },
+  "musique_fresh_2hop__82766_67668__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8734950783942338,
+      0.8837425622664555
+    ],
+    "fee": 3283
+  },
+  "musique_fresh_2hop__435184_84856__checkpoint1__deepseek-flash": {
+    "p": [
+      0.43293442381728814,
+      0.5427848591329887
+    ],
+    "fee": 4043
+  },
+  "musique_fresh_2hop__124932_278133__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3918
+  },
+  "musique_fresh_2hop__445963_6063__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4841118101211094,
+      0.5962895909229334
+    ],
+    "fee": 2695
+  },
+  "musique_fresh_2hop__595747_31270__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5976438203327705,
+      0.6739636787914124
+    ],
+    "fee": 2953
+  },
+  "musique_fresh_2hop__536283_67465__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8932284950276825,
+      0.914825815373659
+    ],
+    "fee": 3417
+  },
+  "musique_fresh_2hop__46065_417697__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7251354979075322,
+      0.7588638130738296
+    ],
+    "fee": 3714
+  },
+  "musique_fresh_2hop__31585_61048__checkpoint1__deepseek-flash": {
+    "p": [
+      0.891457213603266,
+      0.8885124938470497
+    ],
+    "fee": 3083
+  },
+  "musique_fresh_2hop__852122_150107__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5111318988815642,
+      0.6002743510247563
+    ],
+    "fee": 3615
+  },
+  "musique_fresh_2hop__95773_51329__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8164522684525644,
+      0.8414865126451576
+    ],
+    "fee": 3594
+  },
+  "musique_fresh_2hop__42747_83837__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9112630851358715,
+      0.929189696878272
+    ],
+    "fee": 4039
+  },
+  "musique_fresh_2hop__122651_141338__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5596743227919176,
+      0.6323348276219591
+    ],
+    "fee": 2788
+  },
+  "musique_fresh_2hop__92716_319330__checkpoint1__deepseek-flash": {
+    "p": [
+      0.39402146985224556,
+      0.5028483553400094
+    ],
+    "fee": 3313
+  },
+  "musique_fresh_2hop__265989_531490__checkpoint1__deepseek-flash": {
+    "p": [
+      0.903998530307903,
+      0.9332272238218234
+    ],
+    "fee": 3390
+  },
+  "musique_fresh_2hop__435184_67370__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3363578778447562,
+      0.4640520061801486
+    ],
+    "fee": 3806
+  },
+  "musique_fresh_2hop__272714_113442__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9289474247712566,
+      0.9464436941402515
+    ],
+    "fee": 3409
+  },
+  "musique_fresh_2hop__17854_17873__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7217172352419511,
+      0.7756260008590653
+    ],
+    "fee": 3473
+  },
+  "musique_fresh_2hop__819974_129669__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9876017630170519,
+      0.9922878870705101
+    ],
+    "fee": 3838
+  },
+  "musique_fresh_2hop__34495_49388__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8407752618979856,
+      0.8582998436017544
+    ],
+    "fee": 4789
+  },
+  "musique_fresh_2hop__21104_16335__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5254755897429655,
+      0.5806866724185393
+    ],
+    "fee": 3504
+  },
+  "musique_fresh_2hop__9285_42311__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5339295764895813,
+      0.6295175109718602
+    ],
+    "fee": 3915
+  },
+  "musique_fresh_2hop__606439_127399__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7515826300912987,
+      0.7611778846781851
+    ],
+    "fee": 3689
+  },
+  "musique_fresh_2hop__35137_22932__checkpoint1__deepseek-flash": {
+    "p": [
+      0.40855331164487774,
+      0.5006371511139038
+    ],
+    "fee": 3999
+  },
+  "musique_fresh_2hop__390947_232243__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6733645949128393,
+      0.7297085766217897
+    ],
+    "fee": 3187
+  },
+  "musique_fresh_2hop__682872_516436__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3508
+  },
+  "musique_fresh_2hop__2416_53663__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5691352594521645,
+      0.6536579667816798
+    ],
+    "fee": 2955
+  },
+  "musique_fresh_2hop__72660_319330__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7364241773960939,
+      0.7774223183186142
+    ],
+    "fee": 3722
+  },
+  "musique_fresh_2hop__507528_139339__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7644106328369585,
+      0.8024747089757274
+    ],
+    "fee": 3429
+  },
+  "musique_fresh_2hop__152700_141308__checkpoint1__deepseek-flash": {
+    "p": [
+      1.0,
+      1.0
+    ],
+    "fee": 3562
+  },
+  "musique_fresh_2hop__35566_17873__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5205961338494722,
+      0.5842590635274529
+    ],
+    "fee": 3432
+  },
+  "musique_fresh_2hop__307218_161450__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9708689101088859,
+      0.9830196418371056
+    ],
+    "fee": 3605
+  },
+  "musique_fresh_2hop__179149_396277__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9078699933726202,
+      0.9338188408430232
+    ],
+    "fee": 3701
+  },
+  "musique_fresh_2hop__161872_21567__checkpoint1__deepseek-flash": {
+    "p": [
+      0.31950994859320675,
+      0.45040729360931553
+    ],
+    "fee": 4123
+  },
+  "musique_fresh_2hop__645448_77615__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6882886590664153,
+      0.7569774795899766
+    ],
+    "fee": 3940
+  },
+  "musique_fresh_2hop__16844_42173__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8653233155486246,
+      0.892547370760369
+    ],
+    "fee": 3338
+  },
+  "musique_fresh_2hop__61714_53995__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8043096840854245,
+      0.8242843382946304
+    ],
+    "fee": 2858
+  },
+  "musique_fresh_2hop__149862_108549__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8006916951908214,
+      0.8399128481710463
+    ],
+    "fee": 4133
+  },
+  "musique_fresh_3hop1__145194_160545_62931__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4996724542346367,
+      0.5633836599028393
+    ],
+    "fee": 3193
+  },
+  "musique_fresh_3hop1__5544_34179_23375__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5767381201738019,
+      0.6264660098523829
+    ],
+    "fee": 3907
+  },
+  "musique_fresh_3hop1__389955_132457_47686__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4742901057163831,
+      0.5467746932984717
+    ],
+    "fee": 3780
+  },
+  "musique_fresh_3hop2__607269_467331_162182__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9363065104763958,
+      0.9299015332539136
+    ],
+    "fee": 3583
+  },
+  "musique_fresh_3hop2__140194_16797_51068__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2799624609620501,
+      0.4121297782825661
+    ],
+    "fee": 4179
+  },
+  "musique_fresh_3hop2__90098_125104_10557__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2864023566792658,
+      0.4033492636001535
+    ],
+    "fee": 4125
+  },
+  "musique_fresh_3hop1__465684_160545_34754__checkpoint1__deepseek-flash": {
+    "p": [
+      0.46702161344747883,
+      0.5633343400953803
+    ],
+    "fee": 3520
+  },
+  "musique_fresh_3hop2__781093_467331_162182__checkpoint1__deepseek-flash": {
+    "p": [
+      0.848170969327064,
+      0.8445999515065956
+    ],
+    "fee": 3664
+  },
+  "musique_fresh_3hop1__438364_443779_52195__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6879649011066977,
+      0.7188930325872744
+    ],
+    "fee": 3482
+  },
+  "musique_fresh_3hop1__140345_2053_52946__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6692583923823869,
+      0.7037951875938677
+    ],
+    "fee": 4697
+  },
+  "musique_fresh_3hop1__136083_87694_64412__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6908604081109296,
+      0.7205034228656059
+    ],
+    "fee": 3456
+  },
+  "musique_fresh_3hop1__346812_15840_36014__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5797455624345136,
+      0.633017125795775
+    ],
+    "fee": 3637
+  },
+  "musique_fresh_3hop1__844109_720914_41132__checkpoint1__deepseek-flash": {
+    "p": [
+      0.35278192670889086,
+      0.48185084390054117
+    ],
+    "fee": 3424
+  },
+  "musique_fresh_3hop1__635099_131926_87157__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5735266469193727,
+      0.6219761745863046
+    ],
+    "fee": 3617
+  },
+  "musique_fresh_3hop1__152880_131926_87157__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7046810305974582,
+      0.736992779733189
+    ],
+    "fee": 3411
+  },
+  "musique_fresh_3hop1__141138_2053_52946__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3877139299396632,
+      0.4642981253760973
+    ],
+    "fee": 4110
+  },
+  "musique_fresh_3hop1__695430_831637_91775__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8317218450039832,
+      0.8450343256498565
+    ],
+    "fee": 3082
+  },
+  "musique_fresh_3hop1__365934_87694_124169__checkpoint1__deepseek-flash": {
+    "p": [
+      0.33445409360131434,
+      0.4459393041858757
+    ],
+    "fee": 3719
+  },
+  "musique_fresh_3hop1__90327_83076_319330__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5401462963435448,
+      0.5936559649641617
+    ],
+    "fee": 3609
+  },
+  "musique_fresh_3hop1__108881_720914_27537__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6984445218725067,
+      0.7356035688212434
+    ],
+    "fee": 3670
+  },
+  "musique_fresh_3hop1__103254_214799_259594__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5152686153503182,
+      0.5813773815860954
+    ],
+    "fee": 3515
+  },
+  "musique_fresh_3hop1__635099_131926_89261__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7057376021866983,
+      0.7387526500834296
+    ],
+    "fee": 3725
+  },
+  "musique_fresh_3hop1__136016_87694_124169__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2478794215148062,
+      0.3728262435378532
+    ],
+    "fee": 4742
+  },
+  "musique_fresh_3hop1__103751_24918_24991__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3050614219940327,
+      0.416690316024851
+    ],
+    "fee": 3132
+  },
+  "musique_fresh_3hop1__516535_834494_33939__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7604564574075774,
+      0.7999519408270929
+    ],
+    "fee": 4477
+  },
+  "musique_fresh_3hop1__145194_160545_34754__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7025713612076664,
+      0.7390170934336171
+    ],
+    "fee": 3594
+  },
+  "musique_fresh_3hop1__857_846_7794__checkpoint1__deepseek-flash": {
+    "p": [
+      0.27891227896232507,
+      0.4049261661340272
+    ],
+    "fee": 3292
+  },
+  "musique_fresh_3hop1__140994_2053_5289__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7608156198974777,
+      0.7824944241580283
+    ],
+    "fee": 3753
+  },
+  "musique_fresh_3hop2__89854_90327_76291__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6279417441201922,
+      0.6804722453327106
+    ],
+    "fee": 3285
+  },
+  "musique_fresh_3hop1__353661_629431_124169__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6084451576252884,
+      0.6614748810081315
+    ],
+    "fee": 3498
+  },
+  "musique_fresh_3hop1__791757_15840_36002__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5086571997890059,
+      0.5961701248354583
+    ],
+    "fee": 3884
+  },
+  "musique_fresh_3hop2__607269_223623_162182__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7038111857246878,
+      0.7440844665372917
+    ],
+    "fee": 3154
+  },
+  "musique_fresh_3hop1__353661_629431_64412__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7340801364227657,
+      0.7803904362652049
+    ],
+    "fee": 3879
+  },
+  "musique_fresh_3hop1__847420_720378_15538__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3605658932781541,
+      0.47908826714984165
+    ],
+    "fee": 3687
+  },
+  "musique_fresh_3hop1__567955_503371_21711__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4802348647430631,
+      0.5615619239689935
+    ],
+    "fee": 4028
+  },
+  "musique_fresh_3hop1__139862_2053_5289__checkpoint1__deepseek-flash": {
+    "p": [
+      0.667260886169283,
+      0.7142148255921813
+    ],
+    "fee": 3575
+  },
+  "musique_fresh_3hop1__135392_87694_124169__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5225777676506018,
+      0.6142539060838119
+    ],
+    "fee": 4327
+  },
+  "musique_fresh_3hop1__71549_486583_84283__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6909630243484329,
+      0.7228073481573563
+    ],
+    "fee": 2987
+  },
+  "musique_fresh_3hop1__131783_131926_89261__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6910484649608332,
+      0.7305986915134857
+    ],
+    "fee": 2961
+  },
+  "musique_fresh_3hop1__536452_15840_36002__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6500281663309306,
+      0.7221619245437664
+    ],
+    "fee": 3901
+  },
+  "musique_fresh_3hop1__516535_834494_34109__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5606221892262795,
+      0.6083678253378931
+    ],
+    "fee": 3398
+  },
+  "musique_fresh_3hop1__639955_834494_34053__checkpoint1__deepseek-flash": {
+    "p": [
+      0.40402666182649793,
+      0.5161562356212338
+    ],
+    "fee": 2912
+  },
+  "musique_fresh_3hop1__9285_5188_63702__checkpoint1__deepseek-flash": {
+    "p": [
+      0.27145967219977707,
+      0.38595693779630086
+    ],
+    "fee": 4335
+  },
+  "musique_fresh_3hop1__9285_5188_6375__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2661979354160312,
+      0.3549156756010226
+    ],
+    "fee": 4077
+  },
+  "musique_fresh_3hop1__141138_2053_5289__checkpoint1__deepseek-flash": {
+    "p": [
+      0.47428703645661363,
+      0.5486760031326166
+    ],
+    "fee": 4657
+  },
+  "musique_fresh_3hop2__156850_90098_10557__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4338679385503594,
+      0.5274080460431911
+    ],
+    "fee": 4268
+  },
+  "musique_fresh_3hop2__326964_734214_7713__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5105667493599415,
+      0.5801477140725626
+    ],
+    "fee": 2600
+  },
+  "musique_fresh_3hop1__446612_160545_60577__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7108765549022961,
+      0.744928399536912
+    ],
+    "fee": 3448
+  },
+  "musique_fresh_3hop1__33845_42197_18397__checkpoint1__deepseek-flash": {
+    "p": [
+      0.30040282335377744,
+      0.41530408227637156
+    ],
+    "fee": 4373
+  },
+  "musique_fresh_3hop1__278222_42197_18397__checkpoint1__deepseek-flash": {
+    "p": [
+      0.37650111894727983,
+      0.4690713376192019
+    ],
+    "fee": 3807
+  },
+  "musique_fresh_3hop2__91678_90098_10557__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4796234651064413,
+      0.5529138265860535
+    ],
+    "fee": 3745
+  },
+  "musique_fresh_3hop1__604991_339990_15538__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5031381342514015,
+      0.5786169656779189
+    ],
+    "fee": 3125
+  },
+  "musique_fresh_3hop1__536452_15840_36014__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7552998573167359,
+      0.7772492162242457
+    ],
+    "fee": 3802
+  },
+  "musique_fresh_3hop1__765565_326948_10972__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4856253286002241,
+      0.5624053634296304
+    ],
+    "fee": 3911
+  },
+  "musique_fresh_3hop1__579562_629431_64412__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7029042142088436,
+      0.7510022699561426
+    ],
+    "fee": 3853
+  },
+  "musique_fresh_3hop1__652852_2053_5289__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4212830587830674,
+      0.5092944033531498
+    ],
+    "fee": 8842
+  },
+  "musique_fresh_4hop1__726391_153080_33952_34109__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2562145635682789,
+      0.38781123191469785
+    ],
+    "fee": 4328
+  },
+  "musique_fresh_4hop3__719125_132409_223216_35031__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5339560527535192,
+      0.5958199112431233
+    ],
+    "fee": 2980
+  },
+  "musique_fresh_4hop1__391525_49925_13759_736921__checkpoint1__deepseek-flash": {
+    "p": [
+      0.17184986397394153,
+      0.31105329494252565
+    ],
+    "fee": 3718
+  },
+  "musique_fresh_4hop1__277409_49925_13759_736921__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5337469651949583,
+      0.5940621405662205
+    ],
+    "fee": 4328
+  },
+  "musique_fresh_4hop2__9988_261673_70784_61381__checkpoint1__deepseek-flash": {
+    "p": [
+      0.49959971239979817,
+      0.5788040113517611
+    ],
+    "fee": 3723
+  },
+  "musique_fresh_4hop1__271272_508773_85832_745702__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5697002122627612,
+      0.6234356746481575
+    ],
+    "fee": 3724
+  },
+  "musique_fresh_4hop1__749363_49925_13759_736921__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3194299020071157,
+      0.43239675830496827
+    ],
+    "fee": 3445
+  },
+  "musique_fresh_4hop3__673447_132409_145082_35031__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4611365970737613,
+      0.5363245329980757
+    ],
+    "fee": 3335
+  },
+  "musique_fresh_4hop3__39836_29339_508306_70744__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5284398701886203,
+      0.5917648413808991
+    ],
+    "fee": 4192
+  },
+  "musique_fresh_4hop1__88342_75218_128008_80487__checkpoint1__deepseek-flash": {
+    "p": [
+      0.40541524540844237,
+      0.507230549356153
+    ],
+    "fee": 4042
+  },
+  "musique_fresh_4hop1__342858_131850_33952_34088__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8230332475647885,
+      0.8404092199188429
+    ],
+    "fee": 3227
+  },
+  "musique_fresh_4hop3__719125_132409_371500_35031__checkpoint1__deepseek-flash": {
+    "p": [
+      0.27638576902462675,
+      0.3811913487015989
+    ],
+    "fee": 3296
+  },
+  "musique_fresh_4hop1__342858_131850_33952_34053__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6812304187741051,
+      0.7295619797012811
+    ],
+    "fee": 5046
+  },
+  "musique_fresh_4hop1__860115_798482_131926_87157__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5110220928619036,
+      0.5871874670252559
+    ],
+    "fee": 3832
+  },
+  "musique_fresh_4hop3__275416_24325_125104_10557__checkpoint1__deepseek-flash": {
+    "p": [
+      0.24269262133719877,
+      0.36304800762081435
+    ],
+    "fee": 3598
+  },
+  "musique_fresh_4hop1__40316_497223_15840_36002__checkpoint1__deepseek-flash": {
+    "p": [
+      0.15714174638424727,
+      0.29964045603468886
+    ],
+    "fee": 3448
+  },
+  "musique_fresh_4hop1__131632_32392_823060_610794__checkpoint1__deepseek-flash": {
+    "p": [
+      0.38035269303882635,
+      0.46955640722390307
+    ],
+    "fee": 3730
+  },
+  "musique_fresh_4hop3__668721_132409_146285_35031__checkpoint1__deepseek-flash": {
+    "p": [
+      0.43424414688784396,
+      0.5158850566997186
+    ],
+    "fee": 3822
+  },
+  "musique_fresh_4hop3__373573_132409_146285_35031__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3767426359464747,
+      0.46006772676356367
+    ],
+    "fee": 4047
+  },
+  "musique_fresh_4hop1__46196_497223_15840_36002__checkpoint1__deepseek-flash": {
+    "p": [
+      0.325124990360981,
+      0.42020342945594497
+    ],
+    "fee": 3192
+  },
+  "musique_fresh_4hop1__512794_508773_85832_745702__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7994747595399143,
+      0.7745302892874433
+    ],
+    "fee": 2262
+  },
+  "musique_fresh_4hop2__797545_14670_8987_8974__checkpoint1__deepseek-flash": {
+    "p": [
+      0.17417777266401846,
+      0.30392628211255757
+    ],
+    "fee": 4089
+  },
+  "musique_fresh_4hop1__58323_375563_161848_28750__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7826456944741029,
+      0.8064396346029076
+    ],
+    "fee": 3218
+  },
+  "musique_fresh_4hop2__5206_14670_8987_8529__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3078808105557144,
+      0.41453514830750166
+    ],
+    "fee": 4193
+  },
+  "musique_fresh_4hop2__105527_14670_8987_8529__checkpoint1__deepseek-flash": {
+    "p": [
+      0.33991426614720616,
+      0.4165217647462437
+    ],
+    "fee": 3924
+  },
+  "musique_fresh_4hop2__567956_39078_8987_8974__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2875587086098747,
+      0.3939047026631463
+    ],
+    "fee": 3904
+  },
+  "musique_fresh_4hop3__130404_29339_508306_70744__checkpoint1__deepseek-flash": {
+    "p": [
+      0.31206510981085706,
+      0.3913477870718421
+    ],
+    "fee": 4260
+  },
+  "musique_fresh_4hop1__88342_49853_128008_48717__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7133516733916787,
+      0.7459400604894358
+    ],
+    "fee": 4060
+  },
+  "musique_fresh_4hop1__726391_153080_33952_34053__checkpoint1__deepseek-flash": {
+    "p": [
+      0.32161457715315067,
+      0.4439464675585551
+    ],
+    "fee": 4277
+  },
+  "musique_fresh_4hop1__152146_5274_458768_33677__checkpoint1__deepseek-flash": {
+    "p": [
+      0.26723080348364486,
+      0.3780836197950974
+    ],
+    "fee": 3724
+  },
+  "musique_fresh_4hop1__525129_315334_131926_87157__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6544252282829566,
+      0.692370365756764
+    ],
+    "fee": 4003
+  },
+  "musique_fresh_4hop3__491655_858588_68869_274317__checkpoint1__deepseek-flash": {
+    "p": [
+      0.8659016610858339,
+      0.8627441479265204
+    ],
+    "fee": 3530
+  },
+  "musique_fresh_4hop1__404363_705261_41881_22389__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3001973501003605,
+      0.40045853067859416
+    ],
+    "fee": 3570
+  },
+  "musique_fresh_4hop3__131820_29339_508306_70744__checkpoint1__deepseek-flash": {
+    "p": [
+      0.24153682955058464,
+      0.3481069159627647
+    ],
+    "fee": 5088
+  },
+  "musique_fresh_4hop3__695568_769559_131782_718885__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2707352775565469,
+      0.39216271977075
+    ],
+    "fee": 3334
+  },
+  "musique_fresh_4hop1__231402_783837_136629_35301__checkpoint1__deepseek-flash": {
+    "p": [
+      0.48804603341913877,
+      0.5467049681641238
+    ],
+    "fee": 3925
+  },
+  "musique_fresh_4hop1__129928_31258_43153_32993__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6665099492699211,
+      0.7025277876628
+    ],
+    "fee": 3952
+  },
+  "musique_fresh_4hop1__404363_705261_41881_22384__checkpoint1__deepseek-flash": {
+    "p": [
+      0.23892366211862565,
+      0.3797669607833384
+    ],
+    "fee": 4181
+  },
+  "musique_fresh_4hop1__159467_725495_49925_349426__checkpoint1__deepseek-flash": {
+    "p": [
+      0.31768641820793436,
+      0.42935913512755525
+    ],
+    "fee": 4225
+  },
+  "musique_fresh_4hop3__524186_219173_128875_72134__checkpoint1__deepseek-flash": {
+    "p": [
+      0.45050796497517226,
+      0.513049963448595
+    ],
+    "fee": 3631
+  },
+  "musique_fresh_4hop3__385156_9522_28235_22384__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5496435658036815,
+      0.6354287397370058
+    ],
+    "fee": 4176
+  },
+  "musique_fresh_4hop3__819350_387027_68869_716149__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5175582826092407,
+      0.5809489679495741
+    ],
+    "fee": 4130
+  },
+  "musique_fresh_4hop1__341777_508773_85832_745702__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2754610266183445,
+      0.38057736281489585
+    ],
+    "fee": 3828
+  },
+  "musique_fresh_4hop1__608132_508773_85832_745702__checkpoint1__deepseek-flash": {
+    "p": [
+      0.37771553070422736,
+      0.47230463145158835
+    ],
+    "fee": 2921
+  },
+  "musique_fresh_4hop1__342858_131850_159767_81096__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7776968899835324,
+      0.7866712439998995
+    ],
+    "fee": 2804
+  },
+  "musique_fresh_4hop2__161602_474028_88460_21062__checkpoint1__deepseek-flash": {
+    "p": [
+      0.29867355344556024,
+      0.40364273559825464
+    ],
+    "fee": 3272
+  },
+  "musique_fresh_4hop3__101745_38788_25582_21116__checkpoint1__deepseek-flash": {
+    "p": [
+      0.40453864041703963,
+      0.488512313764239
+    ],
+    "fee": 2879
+  },
+  "musique_fresh_4hop1__14045_93667_695397_20634__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4573779187788791,
+      0.5301773955730725
+    ],
+    "fee": 3849
+  },
+  "musique_fresh_4hop2__161602_474028_88460_86452__checkpoint1__deepseek-flash": {
+    "p": [
+      0.44316357000463,
+      0.5063279768262029
+    ],
+    "fee": 4117
+  },
+  "musique_fresh_4hop2__161602_426860_88460_20988__checkpoint1__deepseek-flash": {
+    "p": [
+      0.27753085093738905,
+      0.40458411411177364
+    ],
+    "fee": 3659
+  },
+  "musique_fresh_4hop1__129389_31258_43153_32993__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4337626236357888,
+      0.5071143084196537
+    ],
+    "fee": 3846
+  },
+  "musique_fresh_4hop1__297997_164954_6975_6838__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6478238991645054,
+      0.7286618234353193
+    ],
+    "fee": 3881
+  },
+  "musique_fresh_4hop3__15567_29339_508306_70744__checkpoint1__deepseek-flash": {
+    "p": [
+      0.19937313662825296,
+      0.32786762745107334
+    ],
+    "fee": 3633
+  },
+  "musique_fresh_4hop3__100331_46089_61674_1952__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2757396624630564,
+      0.38265210281072365
+    ],
+    "fee": 3691
+  },
+  "musique_fresh_4hop2__53235_18485_57802_311656__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7232821813412624,
+      0.7475169315244375
+    ],
+    "fee": 3283
+  },
+  "musique_fresh_4hop1__698_669_158722_44900__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7572054532408845,
+      0.770804323030608
+    ],
+    "fee": 3512
+  },
+  "musique_fresh_4hop1__580153_49925_13759_736921__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2895122111040857,
+      0.39502525875929784
+    ],
+    "fee": 4339
+  },
+  "musique_fresh_4hop1__720201_153080_159767_81096__checkpoint1__deepseek-flash": {
+    "p": [
+      0.39919966870426293,
+      0.46623019801644444
+    ],
+    "fee": 4584
+  },
+  "musique_fresh_4hop1__698_669_158722_81270__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5529161683953536,
+      0.5955930864524296
+    ],
+    "fee": 4011
+  },
+  "musique_fresh_4hop1__152146_5274_458768_33637__checkpoint1__deepseek-flash": {
+    "p": [
+      0.25705647007360677,
+      0.3803011913966071
+    ],
+    "fee": 3659
+  },
+  "musique_fresh_4hop1__632232_164954_6975_6891__checkpoint1__deepseek-flash": {
+    "p": [
+      0.39808147069987826,
+      0.4850447956013948
+    ],
+    "fee": 3546
+  },
+  "musique_fresh_4hop1__525129_315334_131926_89261__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6172196941691381,
+      0.6584815084286016
+    ],
+    "fee": 4194
+  },
+  "musique_fresh_4hop2__567956_14670_8987_8974__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2110854614392963,
+      0.32747527173668844
+    ],
+    "fee": 6563
+  },
+  "musique_fresh_4hop1__698_669_158722_161173__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6536433168221234,
+      0.6877814135478093
+    ],
+    "fee": 2951
+  },
+  "musique_fresh_4hop1__709382_146811_31223_45305__checkpoint1__deepseek-flash": {
+    "p": [
+      0.36034849180243445,
+      0.4550975153914987
+    ],
+    "fee": 3206
+  },
+  "musique_fresh_4hop1__14045_93667_695397_4077__checkpoint1__deepseek-flash": {
+    "p": [
+      0.25328033141418826,
+      0.38799634472961075
+    ],
+    "fee": 3978
+  },
+  "musique_fresh_4hop1__130797_31258_43153_32993__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5160960934559126,
+      0.5533802270334027
+    ],
+    "fee": 4366
+  },
+  "musique_fresh_4hop1__709382_146811_31223_130836__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6229574241811165,
+      0.6883943705400978
+    ],
+    "fee": 2094
+  },
+  "musique_fresh_4hop3__287536_387027_68869_716149__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4815185698993273,
+      0.5550308136046574
+    ],
+    "fee": 3441
+  },
+  "musique_fresh_4hop2__71753_623626_70784_61381__checkpoint1__deepseek-flash": {
+    "p": [
+      0.20585500002373391,
+      0.33644101469884835
+    ],
+    "fee": 3386
+  },
+  "musique_fresh_4hop3__673447_132409_223216_35031__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4284349792873616,
+      0.5291115247331623
+    ],
+    "fee": 4729
+  },
+  "musique_fresh_4hop1__562740_49925_13759_736921__checkpoint1__deepseek-flash": {
+    "p": [
+      0.24364808703297125,
+      0.36061259841565735
+    ],
+    "fee": 4398
+  },
+  "musique_fresh_4hop2__703690_61674_1952_78767__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6811254456699,
+      0.7266345759862005
+    ],
+    "fee": 3299
+  },
+  "musique_fresh_4hop2__161602_474028_88460_21057__checkpoint1__deepseek-flash": {
+    "p": [
+      0.31614545515668435,
+      0.38148044122130476
+    ],
+    "fee": 4175
+  },
+  "musique_fresh_4hop1__39871_314549_131976_90181__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5095745255515615,
+      0.593682791262573
+    ],
+    "fee": 3776
+  },
+  "musique_fresh_4hop3__672043_858588_68869_274317__checkpoint1__deepseek-flash": {
+    "p": [
+      0.479793581032783,
+      0.5155935777565457
+    ],
+    "fee": 2667
+  },
+  "musique_fresh_4hop1__72247_497223_15840_36014__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7654704247403886,
+      0.777717386409085
+    ],
+    "fee": 4019
+  },
+  "musique_fresh_4hop1__31283_31258_43153_32993__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4753338733426695,
+      0.5222365972800216
+    ],
+    "fee": 3850
+  },
+  "musique_fresh_4hop1__698_669_158722_74346__checkpoint1__deepseek-flash": {
+    "p": [
+      0.21295394271544865,
+      0.3451494792464704
+    ],
+    "fee": 4107
+  },
+  "musique_fresh_4hop3__204168_9522_28235_22384__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4888730574649526,
+      0.5641737269107315
+    ],
+    "fee": 3275
+  },
+  "musique_fresh_3hop1__639955_834494_33939__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5268100078753647,
+      0.5966958086410126
+    ],
+    "fee": 3877
+  },
+  "musique_fresh_3hop1__109185_720914_27537__checkpoint1__deepseek-flash": {
+    "p": [
+      0.6200059978341814,
+      0.7030070992967306
+    ],
+    "fee": 3580
+  },
+  "musique_fresh_3hop2__19639_90098_10557__checkpoint1__deepseek-flash": {
+    "p": [
+      0.31146783448271803,
+      0.42156212237164425
+    ],
+    "fee": 4346
+  },
+  "musique_fresh_3hop1__140855_2053_5289__checkpoint1__deepseek-flash": {
+    "p": [
+      0.781029172930507,
+      0.7960103613749065
+    ],
+    "fee": 3885
+  },
+  "musique_fresh_3hop1__312146_720914_41132__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3675512520832748,
+      0.4872316658811087
+    ],
+    "fee": 3598
+  },
+  "musique_fresh_3hop1__579562_629431_124169__checkpoint1__deepseek-flash": {
+    "p": [
+      0.27733715497677036,
+      0.42470870646682823
+    ],
+    "fee": 4057
+  },
+  "musique_fresh_3hop1__462960_160545_34754__checkpoint1__deepseek-flash": {
+    "p": [
+      0.41358414800530047,
+      0.5074869425641595
+    ],
+    "fee": 3539
+  },
+  "musique_fresh_3hop1__354480_834494_34088__checkpoint1__deepseek-flash": {
+    "p": [
+      0.708375396795878,
+      0.7373752770861374
+    ],
+    "fee": 3288
+  },
+  "musique_fresh_3hop1__857_846_7791__checkpoint1__deepseek-flash": {
+    "p": [
+      0.27431123755319453,
+      0.4049184203668803
+    ],
+    "fee": 3645
+  },
+  "musique_fresh_3hop1__751782_2053_52946__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7054838283520594,
+      0.7359441250727402
+    ],
+    "fee": 4825
+  },
+  "musique_fresh_3hop1__88707_91850_685675__checkpoint1__deepseek-flash": {
+    "p": [
+      0.9066969434732425,
+      0.9059995732572845
+    ],
+    "fee": 3626
+  },
+  "musique_fresh_3hop2__782397_223623_162182__checkpoint1__deepseek-flash": {
+    "p": [
+      0.4210955541565045,
+      0.5399052993072433
+    ],
+    "fee": 3193
+  },
+  "musique_fresh_3hop1__545624_2053_52946__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5816575968567091,
+      0.6264145110843183
+    ],
+    "fee": 3819
+  },
+  "musique_fresh_3hop1__742464_15840_36002__checkpoint1__deepseek-flash": {
+    "p": [
+      0.3693978077814361,
+      0.49405070875290763
+    ],
+    "fee": 3080
+  },
+  "musique_fresh_3hop1__751782_2053_5289__checkpoint1__deepseek-flash": {
+    "p": [
+      0.527505566217761,
+      0.6022252270558498
+    ],
+    "fee": 3643
+  },
+  "musique_fresh_3hop1__45612_502967_84283__checkpoint1__deepseek-flash": {
+    "p": [
+      0.5009184412885128,
+      0.5758389959657955
+    ],
+    "fee": 3115
+  },
+  "musique_fresh_3hop1__617062_127905_80286__checkpoint1__deepseek-flash": {
+    "p": [
+      0.43497402676806235,
+      0.5299991161213925
+    ],
+    "fee": 3440
+  },
+  "musique_fresh_3hop1__103890_10659_83548__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2409057610076905,
+      0.36716793478885174
+    ],
+    "fee": 3948
+  },
+  "musique_fresh_3hop1__671542_651917_47686__checkpoint1__deepseek-flash": {
+    "p": [
+      0.2823740597643334,
+      0.4148993407809757
+    ],
+    "fee": 3313
+  },
+  "musique_fresh_3hop1__830700_538202_84283__checkpoint1__deepseek-flash": {
+    "p": [
+      0.7426695585701635,
+      0.786859026025588
+    ],
+    "fee": 2930
+  }
+}

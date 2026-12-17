@@ -1,0 +1,674 @@
+[
+  {
+    "unit_id": "native1_hotpot_5ab93781554299131ca422c7_clueweb__deepseek-flash",
+    "stratum": "clueweb/source_finish",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": -0.20000000000000007,
+      "Pro_raw": 0.09999999999999998,
+      "Flash_probability_affine": 0.055634449675455055,
+      "Pro_probability_affine": 0.01545503976462459,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5a75092b55429916b0164242_clueweb__deepseek-flash",
+    "stratum": "clueweb/source_finish",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.0,
+      "Pro_raw": 0.0,
+      "Flash_probability_affine": 0.030641622609335673,
+      "Pro_probability_affine": 0.012366012254589998,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5a71299e5542994082a3e5fe_clueweb__deepseek-flash",
+    "stratum": "clueweb/source_finish",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": -0.019999999999999907,
+      "Pro_raw": 0.020000000000000018,
+      "Flash_probability_affine": 0.023704222041796896,
+      "Pro_probability_affine": 0.00969930051817447,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5ac0e74d554299294b219052_clueweb__deepseek-flash",
+    "stratum": "clueweb/source_finish",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.18999999999999995,
+      "Pro_raw": -0.15000000000000002,
+      "Flash_probability_affine": 0.007370271060229583,
+      "Pro_probability_affine": 0.06745096623358093,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5ae222ec5542996483e648ff_clueweb__deepseek-flash",
+    "stratum": "clueweb/source_search",
+    "rewards": [
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.4,
+      "Pro_raw": 0.35,
+      "Flash_probability_affine": -0.007312260348361299,
+      "Pro_probability_affine": 0.011980390681453068,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5a773c7755429972597f14b5_clueweb__deepseek-flash",
+    "stratum": "clueweb/source_search",
+    "rewards": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.2,
+      "Pro_raw": 0.4,
+      "Flash_probability_affine": 0.012726307998829123,
+      "Pro_probability_affine": 0.020243235151425232,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5ab2f85b55429929539468dc_clueweb__deepseek-flash",
+    "stratum": "clueweb/source_search",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.12000000000000002,
+      "Pro_raw": 0.030000000000000027,
+      "Flash_probability_affine": 0.02343119007083816,
+      "Pro_probability_affine": 0.01732371893657325,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5a77c4fe55429967ab10527b_clueweb__deepseek-flash",
+    "stratum": "clueweb/source_search",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.05999999999999994,
+      "Pro_raw": -0.06999999999999995,
+      "Flash_probability_affine": 0.023851525735060997,
+      "Pro_probability_affine": 0.04782634500131289,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5ae50eff55429908b6326500_fineweb__deepseek-flash",
+    "stratum": "fineweb/source_finish",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.22999999999999998,
+      "Pro_raw": 0.09999999999999998,
+      "Flash_probability_affine": 0.0018998714832981767,
+      "Pro_probability_affine": 0.007990227859119292,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5ae7954b554299540e5a5620_fineweb__deepseek-flash",
+    "stratum": "fineweb/source_finish",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.1499999999999999,
+      "Pro_raw": -0.040000000000000036,
+      "Flash_probability_affine": 0.011897002309745996,
+      "Pro_probability_affine": 0.0244177664423757,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5abc3f505542993a06baf8b2_fineweb__deepseek-flash",
+    "stratum": "fineweb/source_finish",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": -0.20000000000000007,
+      "Pro_raw": 0.010000000000000009,
+      "Flash_probability_affine": 0.04737735181057323,
+      "Pro_probability_affine": 0.011032656386382289,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5ae0a74e554299603e41842f_fineweb__deepseek-flash",
+    "stratum": "fineweb/source_finish",
+    "rewards": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.039999999999999925,
+      "Pro_raw": 0.050000000000000044,
+      "Flash_probability_affine": 0.016678208085668556,
+      "Pro_probability_affine": 0.014657007200157834,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5a75da6d5542992db94736fa_fineweb__deepseek-flash",
+    "stratum": "fineweb/source_search",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": -0.27,
+      "Pro_raw": 0.0,
+      "Flash_probability_affine": 0.06273051957562059,
+      "Pro_probability_affine": 0.047450628210465196,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5ac1f4495542991316484bd2_fineweb__deepseek-flash",
+    "stratum": "fineweb/source_search",
+    "rewards": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.04999999999999999,
+      "Pro_raw": 0.18,
+      "Flash_probability_affine": 0.02675258666134339,
+      "Pro_probability_affine": 0.05181650782364655,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5a8af05d55429950cd6afc1a_fineweb__deepseek-flash",
+    "stratum": "fineweb/source_search",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.010000000000000009,
+      "Pro_raw": 0.33,
+      "Flash_probability_affine": 0.022314468800416654,
+      "Pro_probability_affine": 0.03181616980053076,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  },
+  {
+    "unit_id": "native1_hotpot_5a73cad5554299623ed4ac5e_fineweb__deepseek-flash",
+    "stratum": "fineweb/source_search",
+    "rewards": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "forecasts": {
+      "Flash_raw": 0.050000000000000044,
+      "Pro_raw": 0.25,
+      "Flash_probability_affine": 0.01660815214163136,
+      "Pro_probability_affine": 0.002919513647014149,
+      "prior": 0.021205357142857095,
+      "zero": 0
+    }
+  }
+]

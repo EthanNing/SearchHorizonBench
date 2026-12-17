@@ -1,0 +1,125 @@
+{
+  "answer_audit": {
+    "sample_n": 200,
+    "questions": 175,
+    "unique_answers": 190,
+    "panel_counts": {
+      "equivalent/equivalent": 128,
+      "incorrect/incorrect": 54,
+      "incorrect/unresolved": 5,
+      "unresolved/unresolved": 13
+    },
+    "discordant_execution_count": 51,
+    "discordant_verdicts": {
+      "equivalent/equivalent": 36,
+      "incorrect/unresolved": 2,
+      "incorrect/incorrect": 3,
+      "unresolved/unresolved": 10
+    },
+    "discordant_unique_verdicts": {
+      "equivalent/equivalent": 34,
+      "incorrect/unresolved": 2,
+      "unresolved/unresolved": 10,
+      "incorrect/incorrect": 3
+    },
+    "kappa": 0.9504852446028921,
+    "component_A": {
+      "all_claims_among_correct_targets": {
+        "supported": 181,
+        "unresolved": 234,
+        "contradicted": 22
+      },
+      "all_claims_among_flash_accepted": {
+        "supported": 185,
+        "unresolved": 366,
+        "contradicted": 29
+      },
+      "flash_accepted_targets": {
+        "correct": 412,
+        "unresolved": 156,
+        "incorrect": 12
+      }
+    },
+    "component_B": {
+      "all_claims_among_correct_targets": {
+        "contradicted": 23,
+        "unresolved": 243,
+        "supported": 185
+      },
+      "all_claims_among_flash_accepted": {
+        "contradicted": 30,
+        "unresolved": 361,
+        "supported": 189
+      },
+      "flash_accepted_targets": {
+        "correct": 420,
+        "unresolved": 147,
+        "incorrect": 13
+      }
+    }
+  },
+  "matched_support": {
+    "threshold": "Forecast p(now) >= .80 and predicted incremental gain <= .01. Count by round on the same 60 matched questions. Require four of four exact matches before and after the additional packet and a supporting passage chain. Four observed successes are a descriptive check.",
+    "results": {
+      "Flash": {
+        "1": {
+          "n": 60,
+          "flagged": 6,
+          "unique_flagged_by_round": 6,
+          "correct_4_of_4_both": 2,
+          "evidence_supported": [
+            10,
+            70
+          ],
+          "unique_verified_by_round": 2,
+          "zero_both": 1
+        },
+        "2": {
+          "n": 60,
+          "flagged": 11,
+          "unique_flagged_by_round": 11,
+          "correct_4_of_4_both": 6,
+          "evidence_supported": [
+            10,
+            40,
+            70,
+            80
+          ],
+          "unique_verified_by_round": 4,
+          "zero_both": 3
+        }
+      },
+      "Qwen": {
+        "1": {
+          "n": 60,
+          "flagged": 6,
+          "unique_flagged_by_round": 6,
+          "correct_4_of_4_both": 1,
+          "evidence_supported": [
+            11
+          ],
+          "unique_verified_by_round": 1,
+          "zero_both": 4
+        },
+        "2": {
+          "n": 60,
+          "flagged": 8,
+          "unique_flagged_by_round": 11,
+          "correct_4_of_4_both": 4,
+          "evidence_supported": [
+            63,
+            71,
+            105
+          ],
+          "unique_verified_by_round": 4,
+          "zero_both": 3
+        }
+      }
+    },
+    "missing_link": {
+      "22": "One required link absent from the retrieved texts.",
+      "41": "One required link absent from the retrieved texts.",
+      "106": "One required link absent from the retrieved texts."
+    }
+  }
+}

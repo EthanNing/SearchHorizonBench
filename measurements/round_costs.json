@@ -1,0 +1,1905 @@
+{
+  "development": [
+    {
+      "task": "hotpotqa_fresh_5adf36c55542993344016c3e",
+      "query_tokens": [
+        910,
+        2179
+      ],
+      "reader_tokens": 540,
+      "max_span_margin": 3.3435540199279785
+    },
+    {
+      "task": "hotpotqa_fresh_5ab7ccf455429928e1fe3910",
+      "query_tokens": [
+        527,
+        3002
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -4.767984867095947
+    },
+    {
+      "task": "hotpotqa_fresh_5a88fa145542997e5c09a6e1",
+      "query_tokens": [
+        755,
+        3017
+      ],
+      "reader_tokens": 1279,
+      "max_span_margin": 5.408138275146484
+    },
+    {
+      "task": "hotpotqa_fresh_5a902e755542995651fb50de",
+      "query_tokens": [
+        574,
+        1276
+      ],
+      "reader_tokens": 415,
+      "max_span_margin": 6.936821460723877
+    },
+    {
+      "task": "hotpotqa_fresh_5a8e612b5542995085b3741b",
+      "query_tokens": [
+        564,
+        1698
+      ],
+      "reader_tokens": 495,
+      "max_span_margin": 7.066030502319336
+    },
+    {
+      "task": "hotpotqa_fresh_5ac4392e5542997ea680ca32",
+      "query_tokens": [
+        565,
+        2464
+      ],
+      "reader_tokens": 1087,
+      "max_span_margin": 7.539844989776611
+    },
+    {
+      "task": "hotpotqa_fresh_5ae33a6e5542992f92d8224d",
+      "query_tokens": [
+        600,
+        1843
+      ],
+      "reader_tokens": 677,
+      "max_span_margin": -1.1782715320587158
+    },
+    {
+      "task": "hotpotqa_fresh_5ac005a15542997719eab6fc",
+      "query_tokens": [
+        593,
+        1781
+      ],
+      "reader_tokens": 683,
+      "max_span_margin": 6.149710655212402
+    },
+    {
+      "task": "hotpotqa_fresh_5ae058e855429945ae959331",
+      "query_tokens": [
+        503,
+        2213
+      ],
+      "reader_tokens": 1081,
+      "max_span_margin": 12.575862884521484
+    },
+    {
+      "task": "musique_fresh_2hop__597982_82827",
+      "query_tokens": [
+        672,
+        2197
+      ],
+      "reader_tokens": 697,
+      "max_span_margin": 17.38035774230957
+    },
+    {
+      "task": "musique_fresh_2hop__37477_37038",
+      "query_tokens": [
+        566,
+        2719
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 6.827125549316406
+    },
+    {
+      "task": "musique_fresh_2hop__700097_55584",
+      "query_tokens": [
+        510,
+        2122
+      ],
+      "reader_tokens": 875,
+      "max_span_margin": 2.1683120727539062
+    },
+    {
+      "task": "musique_fresh_2hop__70082_2578",
+      "query_tokens": [
+        618,
+        1715
+      ],
+      "reader_tokens": 527,
+      "max_span_margin": 12.055269241333008
+    },
+    {
+      "task": "musique_fresh_2hop__129019_11444",
+      "query_tokens": [
+        533,
+        2840
+      ],
+      "reader_tokens": 1152,
+      "max_span_margin": 14.373044967651367
+    },
+    {
+      "task": "musique_fresh_2hop__292911_36090",
+      "query_tokens": [
+        514,
+        1639
+      ],
+      "reader_tokens": 679,
+      "max_span_margin": 0.5601890087127686
+    },
+    {
+      "task": "musique_fresh_2hop__88407_25017",
+      "query_tokens": [
+        570,
+        2534
+      ],
+      "reader_tokens": 1077,
+      "max_span_margin": 9.14108943939209
+    },
+    {
+      "task": "musique_fresh_3hop1__11207_210788_3752",
+      "query_tokens": [
+        741,
+        3034
+      ],
+      "reader_tokens": 1267,
+      "max_span_margin": -1.2766389846801758
+    },
+    {
+      "task": "musique_fresh_3hop1__97063_471381_350761",
+      "query_tokens": [
+        764,
+        2411
+      ],
+      "reader_tokens": 1071,
+      "max_span_margin": -2.1257715225219727
+    },
+    {
+      "task": "musique_fresh_4hop1__771620_317689_1286_19220",
+      "query_tokens": [
+        879,
+        3012
+      ],
+      "reader_tokens": 1077,
+      "max_span_margin": 7.705321788787842
+    },
+    {
+      "task": "musique_fresh_4hop3__616279_608613_54405_4107",
+      "query_tokens": [
+        1421,
+        2980
+      ],
+      "reader_tokens": 1040,
+      "max_span_margin": -9.896263122558594
+    },
+    {
+      "task": "musique_fresh_4hop3__756618_691163_306302_65370",
+      "query_tokens": [
+        692,
+        2529
+      ],
+      "reader_tokens": 904,
+      "max_span_margin": -5.979762077331543
+    },
+    {
+      "task": "musique_fresh_4hop1__159600_92441_639038_468296",
+      "query_tokens": [
+        677,
+        2282
+      ],
+      "reader_tokens": 538,
+      "max_span_margin": 5.83774471282959
+    },
+    {
+      "task": "musique_fresh_4hop1__94551_65225_27378_160063",
+      "query_tokens": [
+        1300,
+        4050
+      ],
+      "reader_tokens": 1275,
+      "max_span_margin": 1.1168484687805176
+    },
+    {
+      "task": "musique_fresh_4hop1__132435_84360_334118_41330",
+      "query_tokens": [
+        788,
+        2407
+      ],
+      "reader_tokens": 916,
+      "max_span_margin": -13.603900909423828
+    },
+    {
+      "task": "musique_fresh_4hop1__16401_4520_65397_79385",
+      "query_tokens": [
+        1017,
+        4359
+      ],
+      "reader_tokens": 1218,
+      "max_span_margin": 1.8040719032287598
+    },
+    {
+      "task": "musique_fresh_4hop1__570335_805015_475503_32631",
+      "query_tokens": [
+        808,
+        4111
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -3.3797831535339355
+    },
+    {
+      "task": "musique_fresh_4hop3__312602_629330_15766_63115",
+      "query_tokens": [
+        1139,
+        4508
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -0.21947956085205078
+    },
+    {
+      "task": "musique_fresh_4hop1__319163_106790_158589_157932",
+      "query_tokens": [
+        800,
+        2886
+      ],
+      "reader_tokens": 1220,
+      "max_span_margin": -1.7381582260131836
+    },
+    {
+      "task": "musique_fresh_4hop1__776649_145054_65293_48285",
+      "query_tokens": [
+        693,
+        2485
+      ],
+      "reader_tokens": 744,
+      "max_span_margin": 4.835930824279785
+    },
+    {
+      "task": "musique_fresh_4hop1__189405_715233_91861_124556",
+      "query_tokens": [
+        734,
+        2655
+      ],
+      "reader_tokens": 932,
+      "max_span_margin": -9.429353713989258
+    },
+    {
+      "task": "musique_fresh_3hop2__21987_847670_831253",
+      "query_tokens": [
+        676,
+        3276
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -6.10361909866333
+    },
+    {
+      "task": "musique_fresh_3hop1__71702_787757_69397",
+      "query_tokens": [
+        1059,
+        3879
+      ],
+      "reader_tokens": 1183,
+      "max_span_margin": -10.188186645507812
+    },
+    {
+      "task": "musique_fresh_3hop1__524218_144587_56749",
+      "query_tokens": [
+        703,
+        2441
+      ],
+      "reader_tokens": 1015,
+      "max_span_margin": -5.920315265655518
+    },
+    {
+      "task": "musique_fresh_3hop2__764770_130513_54023",
+      "query_tokens": [
+        661,
+        3176
+      ],
+      "reader_tokens": 1242,
+      "max_span_margin": 8.602607727050781
+    },
+    {
+      "task": "musique_fresh_3hop1__314333_863719_77801",
+      "query_tokens": [
+        690,
+        1767
+      ],
+      "reader_tokens": 506,
+      "max_span_margin": 4.335838317871094
+    },
+    {
+      "task": "musique_fresh_3hop1__381074_5960_52356",
+      "query_tokens": [
+        635,
+        2387
+      ],
+      "reader_tokens": 1059,
+      "max_span_margin": -5.928245544433594
+    },
+    {
+      "task": "musique_fresh_3hop1__715503_146715_45994",
+      "query_tokens": [
+        1018,
+        2175
+      ],
+      "reader_tokens": 653,
+      "max_span_margin": 2.9032540321350098
+    },
+    {
+      "task": "musique_fresh_3hop1__560917_692532_35370",
+      "query_tokens": [
+        542,
+        2556
+      ],
+      "reader_tokens": 1276,
+      "max_span_margin": -3.444359302520752
+    },
+    {
+      "task": "musique_fresh_3hop1__303811_500985_63942",
+      "query_tokens": [
+        623,
+        2792
+      ],
+      "reader_tokens": 1220,
+      "max_span_margin": 0.8953194618225098
+    },
+    {
+      "task": "musique_fresh_3hop1__53592_66733_33264",
+      "query_tokens": [
+        1004,
+        3213
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 8.891677856445312
+    }
+  ],
+  "test": [
+    {
+      "task": "hotpotqa_fresh_5aba18ee5542994dbf0198b4",
+      "query_tokens": [
+        652,
+        2388
+      ],
+      "reader_tokens": 881,
+      "max_span_margin": 2.5402698516845703
+    },
+    {
+      "task": "hotpotqa_fresh_5a78d9c455429970f5fffda7",
+      "query_tokens": [
+        568,
+        2849
+      ],
+      "reader_tokens": 1263,
+      "max_span_margin": -11.396669387817383
+    },
+    {
+      "task": "hotpotqa_fresh_5ae1f2d4554299234fd04358",
+      "query_tokens": [
+        544,
+        2612
+      ],
+      "reader_tokens": 1043,
+      "max_span_margin": 5.294759750366211
+    },
+    {
+      "task": "hotpotqa_fresh_5a802bf05542992bc0c4a6b7",
+      "query_tokens": [
+        537,
+        1824
+      ],
+      "reader_tokens": 724,
+      "max_span_margin": 7.537961959838867
+    },
+    {
+      "task": "hotpotqa_fresh_5abdf1fe55429976d4830a31",
+      "query_tokens": [
+        603,
+        2051
+      ],
+      "reader_tokens": 749,
+      "max_span_margin": 6.051746845245361
+    },
+    {
+      "task": "hotpotqa_fresh_5adf92f15542995534e8c7f3",
+      "query_tokens": [
+        648,
+        2612
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 8.033665657043457
+    },
+    {
+      "task": "hotpotqa_fresh_5a71674f5542994082a3e819",
+      "query_tokens": [
+        627,
+        2135
+      ],
+      "reader_tokens": 738,
+      "max_span_margin": 5.398052215576172
+    },
+    {
+      "task": "hotpotqa_fresh_5a8e2fe95542995085b373d0",
+      "query_tokens": [
+        658,
+        2773
+      ],
+      "reader_tokens": 1105,
+      "max_span_margin": 9.302054405212402
+    },
+    {
+      "task": "hotpotqa_fresh_5a7a749d5542994f819ef1e0",
+      "query_tokens": [
+        740,
+        1984
+      ],
+      "reader_tokens": 887,
+      "max_span_margin": -1.5100197792053223
+    },
+    {
+      "task": "hotpotqa_fresh_5a77731955429972597f1541",
+      "query_tokens": [
+        551,
+        2554
+      ],
+      "reader_tokens": 1174,
+      "max_span_margin": 1.8983774185180664
+    },
+    {
+      "task": "hotpotqa_fresh_5a8ba45b554299240d9c2051",
+      "query_tokens": [
+        513,
+        2871
+      ],
+      "reader_tokens": 1225,
+      "max_span_margin": 4.512032508850098
+    },
+    {
+      "task": "hotpotqa_fresh_5a8b71915542995d1e6f1393",
+      "query_tokens": [
+        784,
+        2751
+      ],
+      "reader_tokens": 903,
+      "max_span_margin": -3.028247356414795
+    },
+    {
+      "task": "hotpotqa_fresh_5ae544035542992663a4f1af",
+      "query_tokens": [
+        965,
+        2903
+      ],
+      "reader_tokens": 899,
+      "max_span_margin": 6.149692535400391
+    },
+    {
+      "task": "hotpotqa_fresh_5a8cddd1554299441c6b9f3a",
+      "query_tokens": [
+        619,
+        3112
+      ],
+      "reader_tokens": 1109,
+      "max_span_margin": 0.07532978057861328
+    },
+    {
+      "task": "hotpotqa_fresh_5a7c2f145542996dd594b8b4",
+      "query_tokens": [
+        828,
+        2898
+      ],
+      "reader_tokens": 1067,
+      "max_span_margin": 0.4959537982940674
+    },
+    {
+      "task": "hotpotqa_fresh_5adf043b5542993a75d263d4",
+      "query_tokens": [
+        582,
+        2523
+      ],
+      "reader_tokens": 1177,
+      "max_span_margin": 6.047685623168945
+    },
+    {
+      "task": "hotpotqa_fresh_5a72a51355429901807daf21",
+      "query_tokens": [
+        640,
+        2902
+      ],
+      "reader_tokens": 1265,
+      "max_span_margin": 4.72891902923584
+    },
+    {
+      "task": "hotpotqa_fresh_5abd93115542996e802b47e0",
+      "query_tokens": [
+        623,
+        4180
+      ],
+      "reader_tokens": 1023,
+      "max_span_margin": -0.7915129661560059
+    },
+    {
+      "task": "hotpotqa_fresh_5a7717635542994aec3b71e3",
+      "query_tokens": [
+        634,
+        2119
+      ],
+      "reader_tokens": 693,
+      "max_span_margin": 3.0473709106445312
+    },
+    {
+      "task": "hotpotqa_fresh_5ac473e4554299204fd21f54",
+      "query_tokens": [
+        542,
+        1761
+      ],
+      "reader_tokens": 625,
+      "max_span_margin": 9.634307861328125
+    },
+    {
+      "task": "hotpotqa_fresh_5a7b2c9155429927d897bf51",
+      "query_tokens": [
+        560,
+        983
+      ],
+      "reader_tokens": 143,
+      "max_span_margin": -4.519872665405273
+    },
+    {
+      "task": "hotpotqa_fresh_5ae15e125542990adbacf773",
+      "query_tokens": [
+        805,
+        2414
+      ],
+      "reader_tokens": 1106,
+      "max_span_margin": -8.621339797973633
+    },
+    {
+      "task": "hotpotqa_fresh_5a7528e955429929fddd850e",
+      "query_tokens": [
+        538,
+        2529
+      ],
+      "reader_tokens": 1138,
+      "max_span_margin": 3.234513998031616
+    },
+    {
+      "task": "hotpotqa_fresh_5ae3776e5542992e3233c40c",
+      "query_tokens": [
+        545,
+        1588
+      ],
+      "reader_tokens": 534,
+      "max_span_margin": 5.9269328117370605
+    },
+    {
+      "task": "hotpotqa_fresh_5a85e24a5542994775f6067f",
+      "query_tokens": [
+        551,
+        2535
+      ],
+      "reader_tokens": 1085,
+      "max_span_margin": 8.619996070861816
+    },
+    {
+      "task": "hotpotqa_fresh_5a84f06f5542994c784dda92",
+      "query_tokens": [
+        613,
+        2910
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 1.514075756072998
+    },
+    {
+      "task": "hotpotqa_fresh_5ae1316555429901ffe4adda",
+      "query_tokens": [
+        597,
+        2552
+      ],
+      "reader_tokens": 1092,
+      "max_span_margin": 2.4517388343811035
+    },
+    {
+      "task": "hotpotqa_fresh_5ab3306a55429969a97a80fd",
+      "query_tokens": [
+        547,
+        2860
+      ],
+      "reader_tokens": 1196,
+      "max_span_margin": 8.983525276184082
+    },
+    {
+      "task": "hotpotqa_fresh_5ac13f425542991316484a96",
+      "query_tokens": [
+        612,
+        2334
+      ],
+      "reader_tokens": 1179,
+      "max_span_margin": -12.966120719909668
+    },
+    {
+      "task": "hotpotqa_fresh_5ab2e3c45542991669774126",
+      "query_tokens": [
+        627,
+        1676
+      ],
+      "reader_tokens": 508,
+      "max_span_margin": 12.049322128295898
+    },
+    {
+      "task": "hotpotqa_fresh_5ab5f372554299488d4d9a60",
+      "query_tokens": [
+        560,
+        2194
+      ],
+      "reader_tokens": 989,
+      "max_span_margin": 10.140674591064453
+    },
+    {
+      "task": "hotpotqa_fresh_5a8b59a65542995d1e6f137c",
+      "query_tokens": [
+        562,
+        2218
+      ],
+      "reader_tokens": 726,
+      "max_span_margin": 1.1221139430999756
+    },
+    {
+      "task": "hotpotqa_fresh_5ab8ee035542991b5579f04b",
+      "query_tokens": [
+        576,
+        2472
+      ],
+      "reader_tokens": 1035,
+      "max_span_margin": 1.9032115936279297
+    },
+    {
+      "task": "hotpotqa_fresh_5ae224da554299234fd043ee",
+      "query_tokens": [
+        526,
+        1894
+      ],
+      "reader_tokens": 704,
+      "max_span_margin": 13.997185707092285
+    },
+    {
+      "task": "hotpotqa_fresh_5a78e9d155429970f5fffdcc",
+      "query_tokens": [
+        561,
+        2253
+      ],
+      "reader_tokens": 955,
+      "max_span_margin": 8.712152481079102
+    },
+    {
+      "task": "hotpotqa_fresh_5a713fb15542994082a3e6f0",
+      "query_tokens": [
+        555,
+        1823
+      ],
+      "reader_tokens": 673,
+      "max_span_margin": 1.9384474754333496
+    },
+    {
+      "task": "hotpotqa_fresh_5ae4bb1255429913cc2044e7",
+      "query_tokens": [
+        539,
+        3263
+      ],
+      "reader_tokens": 1145,
+      "max_span_margin": 5.337760925292969
+    },
+    {
+      "task": "hotpotqa_fresh_5ae1847e55429920d52343ee",
+      "query_tokens": [
+        532,
+        2623
+      ],
+      "reader_tokens": 1189,
+      "max_span_margin": 1.7861456871032715
+    },
+    {
+      "task": "hotpotqa_fresh_5ab8f7535542991b5579f0a7",
+      "query_tokens": [
+        560,
+        2755
+      ],
+      "reader_tokens": 1265,
+      "max_span_margin": -0.7355613708496094
+    },
+    {
+      "task": "hotpotqa_fresh_5a7ce100554299683c1c63b5",
+      "query_tokens": [
+        578,
+        1821
+      ],
+      "reader_tokens": 699,
+      "max_span_margin": 3.755465269088745
+    },
+    {
+      "task": "hotpotqa_fresh_5a756b175542996c70cfaef7",
+      "query_tokens": [
+        545,
+        2498
+      ],
+      "reader_tokens": 1040,
+      "max_span_margin": 13.591147422790527
+    },
+    {
+      "task": "hotpotqa_fresh_5ab92e3c554299753720f777",
+      "query_tokens": [
+        536,
+        2675
+      ],
+      "reader_tokens": 1072,
+      "max_span_margin": -0.8016834259033203
+    },
+    {
+      "task": "hotpotqa_fresh_5a85f2f55542997b5ce40036",
+      "query_tokens": [
+        535,
+        2951
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 9.277606964111328
+    },
+    {
+      "task": "hotpotqa_fresh_5a793f505542994bb9456fd1",
+      "query_tokens": [
+        533,
+        2484
+      ],
+      "reader_tokens": 1057,
+      "max_span_margin": -6.984272003173828
+    },
+    {
+      "task": "musique_fresh_2hop__35418_22458",
+      "query_tokens": [
+        554,
+        2378
+      ],
+      "reader_tokens": 1099,
+      "max_span_margin": -0.20090723037719727
+    },
+    {
+      "task": "musique_fresh_2hop__632870_22402",
+      "query_tokens": [
+        595,
+        2543
+      ],
+      "reader_tokens": 1065,
+      "max_span_margin": -1.973787784576416
+    },
+    {
+      "task": "musique_fresh_2hop__6827_79845",
+      "query_tokens": [
+        570,
+        2474
+      ],
+      "reader_tokens": 1084,
+      "max_span_margin": -1.6980092525482178
+    },
+    {
+      "task": "musique_fresh_2hop__622637_120171",
+      "query_tokens": [
+        511,
+        2579
+      ],
+      "reader_tokens": 1266,
+      "max_span_margin": -3.489182949066162
+    },
+    {
+      "task": "musique_fresh_2hop__30390_36634",
+      "query_tokens": [
+        613,
+        2919
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -3.9930152893066406
+    },
+    {
+      "task": "musique_fresh_2hop__29349_92763",
+      "query_tokens": [
+        590,
+        2098
+      ],
+      "reader_tokens": 814,
+      "max_span_margin": 11.16108226776123
+    },
+    {
+      "task": "musique_fresh_2hop__780238_110949",
+      "query_tokens": [
+        530,
+        2157
+      ],
+      "reader_tokens": 884,
+      "max_span_margin": 0.6649332046508789
+    },
+    {
+      "task": "musique_fresh_2hop__92051_827343",
+      "query_tokens": [
+        603,
+        2960
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 10.182828903198242
+    },
+    {
+      "task": "musique_fresh_2hop__326404_120065",
+      "query_tokens": [
+        672,
+        2937
+      ],
+      "reader_tokens": 1266,
+      "max_span_margin": 9.153115272521973
+    },
+    {
+      "task": "musique_fresh_2hop__7046_44085",
+      "query_tokens": [
+        589,
+        2409
+      ],
+      "reader_tokens": 1083,
+      "max_span_margin": 4.570496559143066
+    },
+    {
+      "task": "musique_fresh_2hop__96137_121319",
+      "query_tokens": [
+        610,
+        1721
+      ],
+      "reader_tokens": 312,
+      "max_span_margin": 12.344703674316406
+    },
+    {
+      "task": "musique_fresh_2hop__142699_67465",
+      "query_tokens": [
+        688,
+        2940
+      ],
+      "reader_tokens": 1125,
+      "max_span_margin": 7.9405364990234375
+    },
+    {
+      "task": "musique_fresh_2hop__435184_84856",
+      "query_tokens": [
+        658,
+        3413
+      ],
+      "reader_tokens": 1108,
+      "max_span_margin": 11.921171188354492
+    },
+    {
+      "task": "musique_fresh_2hop__445963_6063",
+      "query_tokens": [
+        532,
+        1819
+      ],
+      "reader_tokens": 647,
+      "max_span_margin": 4.184167385101318
+    },
+    {
+      "task": "musique_fresh_2hop__852122_150107",
+      "query_tokens": [
+        561,
+        2802
+      ],
+      "reader_tokens": 1258,
+      "max_span_margin": -1.1246986389160156
+    },
+    {
+      "task": "musique_fresh_2hop__92716_319330",
+      "query_tokens": [
+        933,
+        2610
+      ],
+      "reader_tokens": 709,
+      "max_span_margin": 2.76605224609375
+    },
+    {
+      "task": "musique_fresh_2hop__435184_67370",
+      "query_tokens": [
+        616,
+        2960
+      ],
+      "reader_tokens": 1078,
+      "max_span_margin": 5.06166934967041
+    },
+    {
+      "task": "musique_fresh_2hop__17854_17873",
+      "query_tokens": [
+        677,
+        2751
+      ],
+      "reader_tokens": 1224,
+      "max_span_margin": 3.9220197200775146
+    },
+    {
+      "task": "musique_fresh_2hop__21104_16335",
+      "query_tokens": [
+        581,
+        2676
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 7.587871551513672
+    },
+    {
+      "task": "musique_fresh_2hop__606439_127399",
+      "query_tokens": [
+        566,
+        2581
+      ],
+      "reader_tokens": 1190,
+      "max_span_margin": 6.754110813140869
+    },
+    {
+      "task": "musique_fresh_2hop__35137_22932",
+      "query_tokens": [
+        837,
+        3150
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -2.8979015350341797
+    },
+    {
+      "task": "musique_fresh_2hop__2416_53663",
+      "query_tokens": [
+        578,
+        2184
+      ],
+      "reader_tokens": 888,
+      "max_span_margin": -3.068978786468506
+    },
+    {
+      "task": "musique_fresh_2hop__72660_319330",
+      "query_tokens": [
+        616,
+        2741
+      ],
+      "reader_tokens": 1135,
+      "max_span_margin": 6.23748779296875
+    },
+    {
+      "task": "musique_fresh_2hop__507528_139339",
+      "query_tokens": [
+        496,
+        2501
+      ],
+      "reader_tokens": 1076,
+      "max_span_margin": 2.2542285919189453
+    },
+    {
+      "task": "musique_fresh_2hop__35566_17873",
+      "query_tokens": [
+        746,
+        2864
+      ],
+      "reader_tokens": 1202,
+      "max_span_margin": 2.407451629638672
+    },
+    {
+      "task": "musique_fresh_2hop__161872_21567",
+      "query_tokens": [
+        1001,
+        4056
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -3.691798686981201
+    },
+    {
+      "task": "musique_fresh_2hop__645448_77615",
+      "query_tokens": [
+        595,
+        2899
+      ],
+      "reader_tokens": 1185,
+      "max_span_margin": -4.559831619262695
+    },
+    {
+      "task": "musique_fresh_2hop__61714_53995",
+      "query_tokens": [
+        588,
+        2168
+      ],
+      "reader_tokens": 712,
+      "max_span_margin": 6.487837314605713
+    },
+    {
+      "task": "musique_fresh_3hop1__389955_132457_47686",
+      "query_tokens": [
+        646,
+        2835
+      ],
+      "reader_tokens": 1137,
+      "max_span_margin": -2.9518184661865234
+    },
+    {
+      "task": "musique_fresh_3hop2__140194_16797_51068",
+      "query_tokens": [
+        834,
+        3761
+      ],
+      "reader_tokens": 1179,
+      "max_span_margin": 5.363649845123291
+    },
+    {
+      "task": "musique_fresh_3hop2__90098_125104_10557",
+      "query_tokens": [
+        1002,
+        3555
+      ],
+      "reader_tokens": 1072,
+      "max_span_margin": 7.428433418273926
+    },
+    {
+      "task": "musique_fresh_3hop1__465684_160545_34754",
+      "query_tokens": [
+        628,
+        2741
+      ],
+      "reader_tokens": 1276,
+      "max_span_margin": 0.9573969841003418
+    },
+    {
+      "task": "musique_fresh_3hop1__346812_15840_36014",
+      "query_tokens": [
+        620,
+        2455
+      ],
+      "reader_tokens": 1195,
+      "max_span_margin": -9.4912109375
+    },
+    {
+      "task": "musique_fresh_3hop1__844109_720914_41132",
+      "query_tokens": [
+        742,
+        2657
+      ],
+      "reader_tokens": 1207,
+      "max_span_margin": 4.6772780418396
+    },
+    {
+      "task": "musique_fresh_3hop1__152880_131926_87157",
+      "query_tokens": [
+        578,
+        2323
+      ],
+      "reader_tokens": 1212,
+      "max_span_margin": -6.664791107177734
+    },
+    {
+      "task": "musique_fresh_3hop1__141138_2053_52946",
+      "query_tokens": [
+        690,
+        3540
+      ],
+      "reader_tokens": 1140,
+      "max_span_margin": 8.589567184448242
+    },
+    {
+      "task": "musique_fresh_3hop1__365934_87694_124169",
+      "query_tokens": [
+        981,
+        2757
+      ],
+      "reader_tokens": 1106,
+      "max_span_margin": -3.0877127647399902
+    },
+    {
+      "task": "musique_fresh_3hop1__103254_214799_259594",
+      "query_tokens": [
+        573,
+        3006
+      ],
+      "reader_tokens": 874,
+      "max_span_margin": 7.915557861328125
+    },
+    {
+      "task": "musique_fresh_3hop1__136016_87694_124169",
+      "query_tokens": [
+        1360,
+        5314
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -4.751683712005615
+    },
+    {
+      "task": "musique_fresh_3hop1__103751_24918_24991",
+      "query_tokens": [
+        1069,
+        2244
+      ],
+      "reader_tokens": 683,
+      "max_span_margin": 6.5023016929626465
+    },
+    {
+      "task": "musique_fresh_3hop1__516535_834494_33939",
+      "query_tokens": [
+        573,
+        3994
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 11.084746360778809
+    },
+    {
+      "task": "musique_fresh_3hop1__145194_160545_34754",
+      "query_tokens": [
+        629,
+        2626
+      ],
+      "reader_tokens": 1250,
+      "max_span_margin": -2.456472396850586
+    },
+    {
+      "task": "musique_fresh_3hop1__857_846_7794",
+      "query_tokens": [
+        746,
+        2856
+      ],
+      "reader_tokens": 1142,
+      "max_span_margin": -1.9106512069702148
+    },
+    {
+      "task": "musique_fresh_3hop1__353661_629431_124169",
+      "query_tokens": [
+        1002,
+        2532
+      ],
+      "reader_tokens": 927,
+      "max_span_margin": 3.742428779602051
+    },
+    {
+      "task": "musique_fresh_3hop2__607269_223623_162182",
+      "query_tokens": [
+        705,
+        2275
+      ],
+      "reader_tokens": 1010,
+      "max_span_margin": 13.401993751525879
+    },
+    {
+      "task": "musique_fresh_3hop1__847420_720378_15538",
+      "query_tokens": [
+        605,
+        2771
+      ],
+      "reader_tokens": 1175,
+      "max_span_margin": -4.112529754638672
+    },
+    {
+      "task": "musique_fresh_3hop1__567955_503371_21711",
+      "query_tokens": [
+        723,
+        3063
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 9.706080436706543
+    },
+    {
+      "task": "musique_fresh_3hop1__71549_486583_84283",
+      "query_tokens": [
+        725,
+        2501
+      ],
+      "reader_tokens": 829,
+      "max_span_margin": 14.678410530090332
+    },
+    {
+      "task": "musique_fresh_3hop1__516535_834494_34109",
+      "query_tokens": [
+        580,
+        2504
+      ],
+      "reader_tokens": 1022,
+      "max_span_margin": -0.9024331569671631
+    },
+    {
+      "task": "musique_fresh_3hop1__639955_834494_34053",
+      "query_tokens": [
+        645,
+        2404
+      ],
+      "reader_tokens": 919,
+      "max_span_margin": 5.838920593261719
+    },
+    {
+      "task": "musique_fresh_3hop1__9285_5188_63702",
+      "query_tokens": [
+        1725,
+        4185
+      ],
+      "reader_tokens": 1225,
+      "max_span_margin": -0.27501487731933594
+    },
+    {
+      "task": "musique_fresh_3hop1__9285_5188_6375",
+      "query_tokens": [
+        965,
+        3565
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 6.080265045166016
+    },
+    {
+      "task": "musique_fresh_3hop1__141138_2053_5289",
+      "query_tokens": [
+        1409,
+        4052
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 5.387899398803711
+    },
+    {
+      "task": "musique_fresh_3hop2__156850_90098_10557",
+      "query_tokens": [
+        909,
+        3208
+      ],
+      "reader_tokens": 1253,
+      "max_span_margin": 8.005441665649414
+    },
+    {
+      "task": "musique_fresh_3hop2__326964_734214_7713",
+      "query_tokens": [
+        903,
+        1660
+      ],
+      "reader_tokens": 325,
+      "max_span_margin": 0.035723209381103516
+    },
+    {
+      "task": "musique_fresh_3hop1__446612_160545_60577",
+      "query_tokens": [
+        591,
+        2542
+      ],
+      "reader_tokens": 1170,
+      "max_span_margin": -4.512767791748047
+    },
+    {
+      "task": "musique_fresh_3hop1__33845_42197_18397",
+      "query_tokens": [
+        1190,
+        3732
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 7.481320381164551
+    },
+    {
+      "task": "musique_fresh_3hop1__278222_42197_18397",
+      "query_tokens": [
+        798,
+        3418
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 5.222716331481934
+    },
+    {
+      "task": "musique_fresh_3hop1__604991_339990_15538",
+      "query_tokens": [
+        566,
+        2186
+      ],
+      "reader_tokens": 889,
+      "max_span_margin": -1.524890422821045
+    },
+    {
+      "task": "musique_fresh_3hop1__765565_326948_10972",
+      "query_tokens": [
+        614,
+        3117
+      ],
+      "reader_tokens": 1091,
+      "max_span_margin": 5.460524082183838
+    },
+    {
+      "task": "musique_fresh_3hop1__652852_2053_5289",
+      "query_tokens": [
+        5691,
+        10576
+      ],
+      "reader_tokens": 1095,
+      "max_span_margin": -9.215057373046875
+    },
+    {
+      "task": "musique_fresh_4hop1__726391_153080_33952_34109",
+      "query_tokens": [
+        1181,
+        3405
+      ],
+      "reader_tokens": 1144,
+      "max_span_margin": 1.655287265777588
+    },
+    {
+      "task": "musique_fresh_4hop3__719125_132409_223216_35031",
+      "query_tokens": [
+        956,
+        1979
+      ],
+      "reader_tokens": 551,
+      "max_span_margin": 2.1822891235351562
+    },
+    {
+      "task": "musique_fresh_4hop1__391525_49925_13759_736921",
+      "query_tokens": [
+        828,
+        2566
+      ],
+      "reader_tokens": 1096,
+      "max_span_margin": -10.193436622619629
+    },
+    {
+      "task": "musique_fresh_4hop1__277409_49925_13759_736921",
+      "query_tokens": [
+        1695,
+        3652
+      ],
+      "reader_tokens": 1098,
+      "max_span_margin": -6.433582305908203
+    },
+    {
+      "task": "musique_fresh_4hop2__9988_261673_70784_61381",
+      "query_tokens": [
+        883,
+        3233
+      ],
+      "reader_tokens": 1090,
+      "max_span_margin": 7.591497421264648
+    },
+    {
+      "task": "musique_fresh_4hop1__271272_508773_85832_745702",
+      "query_tokens": [
+        1220,
+        3410
+      ],
+      "reader_tokens": 1080,
+      "max_span_margin": 2.0629801750183105
+    },
+    {
+      "task": "musique_fresh_4hop1__749363_49925_13759_736921",
+      "query_tokens": [
+        766,
+        2922
+      ],
+      "reader_tokens": 1142,
+      "max_span_margin": 0.986015796661377
+    },
+    {
+      "task": "musique_fresh_4hop3__673447_132409_145082_35031",
+      "query_tokens": [
+        1020,
+        2575
+      ],
+      "reader_tokens": 734,
+      "max_span_margin": 9.890716552734375
+    },
+    {
+      "task": "musique_fresh_4hop3__39836_29339_508306_70744",
+      "query_tokens": [
+        967,
+        3454
+      ],
+      "reader_tokens": 1090,
+      "max_span_margin": -2.0403542518615723
+    },
+    {
+      "task": "musique_fresh_4hop1__88342_75218_128008_80487",
+      "query_tokens": [
+        873,
+        3594
+      ],
+      "reader_tokens": 1156,
+      "max_span_margin": 12.20957088470459
+    },
+    {
+      "task": "musique_fresh_4hop3__719125_132409_371500_35031",
+      "query_tokens": [
+        804,
+        2356
+      ],
+      "reader_tokens": 923,
+      "max_span_margin": 2.2961833477020264
+    },
+    {
+      "task": "musique_fresh_4hop3__275416_24325_125104_10557",
+      "query_tokens": [
+        576,
+        2965
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -4.769299030303955
+    },
+    {
+      "task": "musique_fresh_4hop1__40316_497223_15840_36002",
+      "query_tokens": [
+        623,
+        2706
+      ],
+      "reader_tokens": 1105,
+      "max_span_margin": 7.037945747375488
+    },
+    {
+      "task": "musique_fresh_4hop1__131632_32392_823060_610794",
+      "query_tokens": [
+        851,
+        2652
+      ],
+      "reader_tokens": 1010,
+      "max_span_margin": -2.0171399116516113
+    },
+    {
+      "task": "musique_fresh_4hop3__668721_132409_146285_35031",
+      "query_tokens": [
+        894,
+        2873
+      ],
+      "reader_tokens": 1260,
+      "max_span_margin": 4.0629682540893555
+    },
+    {
+      "task": "musique_fresh_4hop2__797545_14670_8987_8974",
+      "query_tokens": [
+        1178,
+        3118
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -10.718469619750977
+    },
+    {
+      "task": "musique_fresh_4hop2__5206_14670_8987_8529",
+      "query_tokens": [
+        1526,
+        3319
+      ],
+      "reader_tokens": 1093,
+      "max_span_margin": -7.325648307800293
+    },
+    {
+      "task": "musique_fresh_4hop2__105527_14670_8987_8529",
+      "query_tokens": [
+        1139,
+        4206
+      ],
+      "reader_tokens": 1127,
+      "max_span_margin": -10.103155136108398
+    },
+    {
+      "task": "musique_fresh_4hop2__567956_39078_8987_8974",
+      "query_tokens": [
+        917,
+        3714
+      ],
+      "reader_tokens": 1260,
+      "max_span_margin": -11.891166687011719
+    },
+    {
+      "task": "musique_fresh_4hop3__130404_29339_508306_70744",
+      "query_tokens": [
+        1026,
+        3970
+      ],
+      "reader_tokens": 1260,
+      "max_span_margin": -14.477689743041992
+    },
+    {
+      "task": "musique_fresh_4hop1__726391_153080_33952_34053",
+      "query_tokens": [
+        988,
+        3748
+      ],
+      "reader_tokens": 1213,
+      "max_span_margin": -5.656124114990234
+    },
+    {
+      "task": "musique_fresh_4hop1__152146_5274_458768_33677",
+      "query_tokens": [
+        699,
+        3290
+      ],
+      "reader_tokens": 975,
+      "max_span_margin": -7.0534772872924805
+    },
+    {
+      "task": "musique_fresh_4hop1__525129_315334_131926_87157",
+      "query_tokens": [
+        676,
+        3270
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 8.634659767150879
+    },
+    {
+      "task": "musique_fresh_4hop1__404363_705261_41881_22389",
+      "query_tokens": [
+        842,
+        2652
+      ],
+      "reader_tokens": 1222,
+      "max_span_margin": -11.58681869506836
+    },
+    {
+      "task": "musique_fresh_4hop3__131820_29339_508306_70744",
+      "query_tokens": [
+        2210,
+        4008
+      ],
+      "reader_tokens": 1004,
+      "max_span_margin": -15.166879653930664
+    },
+    {
+      "task": "musique_fresh_4hop3__695568_769559_131782_718885",
+      "query_tokens": [
+        659,
+        2404
+      ],
+      "reader_tokens": 918,
+      "max_span_margin": -10.290218353271484
+    },
+    {
+      "task": "musique_fresh_4hop1__231402_783837_136629_35301",
+      "query_tokens": [
+        940,
+        2963
+      ],
+      "reader_tokens": 1087,
+      "max_span_margin": -4.459436893463135
+    },
+    {
+      "task": "musique_fresh_4hop1__129928_31258_43153_32993",
+      "query_tokens": [
+        1156,
+        3472
+      ],
+      "reader_tokens": 1130,
+      "max_span_margin": -1.9596986770629883
+    },
+    {
+      "task": "musique_fresh_4hop1__404363_705261_41881_22384",
+      "query_tokens": [
+        1025,
+        3250
+      ],
+      "reader_tokens": 1213,
+      "max_span_margin": -15.838136672973633
+    },
+    {
+      "task": "musique_fresh_4hop3__524186_219173_128875_72134",
+      "query_tokens": [
+        732,
+        2869
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -3.7952065467834473
+    },
+    {
+      "task": "musique_fresh_4hop3__385156_9522_28235_22384",
+      "query_tokens": [
+        664,
+        3626
+      ],
+      "reader_tokens": 1150,
+      "max_span_margin": -4.045245170593262
+    },
+    {
+      "task": "musique_fresh_4hop3__819350_387027_68869_716149",
+      "query_tokens": [
+        1193,
+        3123
+      ],
+      "reader_tokens": 1065,
+      "max_span_margin": 1.240907907485962
+    },
+    {
+      "task": "musique_fresh_4hop2__161602_474028_88460_21062",
+      "query_tokens": [
+        1393,
+        2340
+      ],
+      "reader_tokens": 466,
+      "max_span_margin": -0.6230711936950684
+    },
+    {
+      "task": "musique_fresh_4hop3__101745_38788_25582_21116",
+      "query_tokens": [
+        1218,
+        2420
+      ],
+      "reader_tokens": 387,
+      "max_span_margin": 3.9243087768554688
+    },
+    {
+      "task": "musique_fresh_4hop1__14045_93667_695397_20634",
+      "query_tokens": [
+        703,
+        3109
+      ],
+      "reader_tokens": 1258,
+      "max_span_margin": -10.242389678955078
+    },
+    {
+      "task": "musique_fresh_4hop2__161602_474028_88460_86452",
+      "query_tokens": [
+        1001,
+        3503
+      ],
+      "reader_tokens": 1188,
+      "max_span_margin": -6.74751615524292
+    },
+    {
+      "task": "musique_fresh_4hop2__161602_426860_88460_20988",
+      "query_tokens": [
+        793,
+        2858
+      ],
+      "reader_tokens": 778,
+      "max_span_margin": 5.403402328491211
+    },
+    {
+      "task": "musique_fresh_4hop3__15567_29339_508306_70744",
+      "query_tokens": [
+        666,
+        3374
+      ],
+      "reader_tokens": 1179,
+      "max_span_margin": -10.923051834106445
+    },
+    {
+      "task": "musique_fresh_4hop3__100331_46089_61674_1952",
+      "query_tokens": [
+        995,
+        2737
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": -6.409493923187256
+    },
+    {
+      "task": "musique_fresh_4hop1__720201_153080_159767_81096",
+      "query_tokens": [
+        1125,
+        3430
+      ],
+      "reader_tokens": 1262,
+      "max_span_margin": -2.7106127738952637
+    },
+    {
+      "task": "musique_fresh_4hop1__152146_5274_458768_33637",
+      "query_tokens": [
+        711,
+        3568
+      ],
+      "reader_tokens": 971,
+      "max_span_margin": -9.346166610717773
+    },
+    {
+      "task": "musique_fresh_4hop1__632232_164954_6975_6891",
+      "query_tokens": [
+        749,
+        2664
+      ],
+      "reader_tokens": 1251,
+      "max_span_margin": 3.5020947456359863
+    },
+    {
+      "task": "musique_fresh_4hop2__567956_14670_8987_8974",
+      "query_tokens": [
+        4080,
+        7886
+      ],
+      "reader_tokens": 783,
+      "max_span_margin": -5.851564884185791
+    },
+    {
+      "task": "musique_fresh_4hop1__709382_146811_31223_45305",
+      "query_tokens": [
+        754,
+        2353
+      ],
+      "reader_tokens": 914,
+      "max_span_margin": -7.947091102600098
+    },
+    {
+      "task": "musique_fresh_4hop1__14045_93667_695397_4077",
+      "query_tokens": [
+        984,
+        3433
+      ],
+      "reader_tokens": 898,
+      "max_span_margin": -3.648703098297119
+    },
+    {
+      "task": "musique_fresh_4hop1__709382_146811_31223_130836",
+      "query_tokens": [
+        745,
+        1304
+      ],
+      "reader_tokens": 140,
+      "max_span_margin": 1.0644299983978271
+    },
+    {
+      "task": "musique_fresh_4hop2__71753_623626_70784_61381",
+      "query_tokens": [
+        819,
+        3526
+      ],
+      "reader_tokens": 1084,
+      "max_span_margin": -11.663019180297852
+    },
+    {
+      "task": "musique_fresh_4hop3__673447_132409_223216_35031",
+      "query_tokens": [
+        1176,
+        3703
+      ],
+      "reader_tokens": 1217,
+      "max_span_margin": 7.457959175109863
+    },
+    {
+      "task": "musique_fresh_4hop1__562740_49925_13759_736921",
+      "query_tokens": [
+        1135,
+        6016
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 5.312318801879883
+    },
+    {
+      "task": "musique_fresh_4hop2__161602_474028_88460_21057",
+      "query_tokens": [
+        1500,
+        3477
+      ],
+      "reader_tokens": 952,
+      "max_span_margin": -6.942314624786377
+    },
+    {
+      "task": "musique_fresh_4hop1__39871_314549_131976_90181",
+      "query_tokens": [
+        681,
+        3076
+      ],
+      "reader_tokens": 1203,
+      "max_span_margin": -2.277336597442627
+    },
+    {
+      "task": "musique_fresh_4hop1__31283_31258_43153_32993",
+      "query_tokens": [
+        1207,
+        3602
+      ],
+      "reader_tokens": 1091,
+      "max_span_margin": -4.420312881469727
+    },
+    {
+      "task": "musique_fresh_4hop1__698_669_158722_74346",
+      "query_tokens": [
+        1203,
+        3189
+      ],
+      "reader_tokens": 1100,
+      "max_span_margin": -5.325573921203613
+    },
+    {
+      "task": "musique_fresh_4hop3__204168_9522_28235_22384",
+      "query_tokens": [
+        634,
+        2372
+      ],
+      "reader_tokens": 693,
+      "max_span_margin": 3.7779994010925293
+    },
+    {
+      "task": "musique_fresh_3hop1__639955_834494_33939",
+      "query_tokens": [
+        661,
+        2955
+      ],
+      "reader_tokens": 1145,
+      "max_span_margin": -0.35732078552246094
+    },
+    {
+      "task": "musique_fresh_3hop2__19639_90098_10557",
+      "query_tokens": [
+        987,
+        3941
+      ],
+      "reader_tokens": 1257,
+      "max_span_margin": 5.262157917022705
+    },
+    {
+      "task": "musique_fresh_3hop1__312146_720914_41132",
+      "query_tokens": [
+        708,
+        3099
+      ],
+      "reader_tokens": 1260,
+      "max_span_margin": -8.425593376159668
+    },
+    {
+      "task": "musique_fresh_3hop1__462960_160545_34754",
+      "query_tokens": [
+        594,
+        2768
+      ],
+      "reader_tokens": 1280,
+      "max_span_margin": 6.104011058807373
+    },
+    {
+      "task": "musique_fresh_3hop1__354480_834494_34088",
+      "query_tokens": [
+        519,
+        2392
+      ],
+      "reader_tokens": 899,
+      "max_span_margin": -0.9754781723022461
+    },
+    {
+      "task": "musique_fresh_3hop1__857_846_7791",
+      "query_tokens": [
+        771,
+        3250
+      ],
+      "reader_tokens": 1135,
+      "max_span_margin": -0.10079813003540039
+    },
+    {
+      "task": "musique_fresh_3hop2__782397_223623_162182",
+      "query_tokens": [
+        596,
+        2525
+      ],
+      "reader_tokens": 1077,
+      "max_span_margin": 12.075297355651855
+    },
+    {
+      "task": "musique_fresh_3hop1__742464_15840_36002",
+      "query_tokens": [
+        572,
+        2293
+      ],
+      "reader_tokens": 1055,
+      "max_span_margin": -3.362231731414795
+    },
+    {
+      "task": "musique_fresh_3hop1__45612_502967_84283",
+      "query_tokens": [
+        673,
+        2183
+      ],
+      "reader_tokens": 936,
+      "max_span_margin": 10.539381980895996
+    },
+    {
+      "task": "musique_fresh_3hop1__617062_127905_80286",
+      "query_tokens": [
+        639,
+        3164
+      ],
+      "reader_tokens": 1160,
+      "max_span_margin": -0.9126458168029785
+    },
+    {
+      "task": "musique_fresh_3hop1__103890_10659_83548",
+      "query_tokens": [
+        918,
+        2991
+      ],
+      "reader_tokens": 1267,
+      "max_span_margin": -2.48060941696167
+    },
+    {
+      "task": "musique_fresh_3hop1__671542_651917_47686",
+      "query_tokens": [
+        553,
+        2447
+      ],
+      "reader_tokens": 1090,
+      "max_span_margin": -1.2737996578216553
+    }
+  ]
+}
